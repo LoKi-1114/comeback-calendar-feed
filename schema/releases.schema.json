@@ -1,0 +1,316 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Conflict": {
+      "description": "Sources disagree on a field. Values are keyed by source name.",
+      "properties": {
+        "field": {
+          "title": "Field",
+          "type": "string"
+        },
+        "values": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Values",
+          "type": "object"
+        }
+      },
+      "required": [
+        "field",
+        "values"
+      ],
+      "title": "Conflict",
+      "type": "object"
+    },
+    "Release": {
+      "description": "One release in the feed (``releases.json``).",
+      "properties": {
+        "id": {
+          "pattern": "^rel_[0-9a-f]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "artist_ids": {
+          "items": {
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Artist Ids",
+          "type": "array"
+        },
+        "title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Release name (album/single), as listed",
+          "title": "Title"
+        },
+        "title_track": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Title track, when different",
+          "title": "Title Track"
+        },
+        "title_confirmed": {
+          "default": false,
+          "title": "Title Confirmed",
+          "type": "boolean"
+        },
+        "types": {
+          "items": {
+            "$ref": "#/$defs/ReleaseType"
+          },
+          "minItems": 1,
+          "title": "Types",
+          "type": "array"
+        },
+        "date_local": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Release date in source_tz. Null only while TBA/postponed.",
+          "title": "Date Local"
+        },
+        "time_local": {
+          "anyOf": [
+            {
+              "format": "time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Release time in source_tz. Null when not announced.",
+          "title": "Time Local"
+        },
+        "source_tz": {
+          "default": "Asia/Seoul",
+          "description": "IANA timezone name",
+          "examples": [
+            "Asia/Seoul",
+            "Asia/Tokyo"
+          ],
+          "title": "Source Tz",
+          "type": "string"
+        },
+        "market": {
+          "anyOf": [
+            {
+              "description": "ISO 3166-1 alpha-2 country code",
+              "pattern": "^[A-Z]{2}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Market the release targets when it differs from the artist's",
+          "title": "Market"
+        },
+        "status": {
+          "$ref": "#/$defs/ReleaseStatus",
+          "default": "scheduled"
+        },
+        "flags": {
+          "description": "Precomputed by the feed builder, display order",
+          "items": {
+            "description": "ISO 3166-1 alpha-2 country code",
+            "pattern": "^[A-Z]{2}$",
+            "type": "string"
+          },
+          "title": "Flags",
+          "type": "array"
+        },
+        "confidence": {
+          "default": 0.5,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/SourceRef"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "conflicts": {
+          "items": {
+            "$ref": "#/$defs/Conflict"
+          },
+          "title": "Conflicts",
+          "type": "array"
+        },
+        "updated_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Updated At"
+        },
+        "time_confirmed": {
+          "readOnly": true,
+          "title": "Time Confirmed",
+          "type": "boolean"
+        },
+        "release_at_utc": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Exact release instant, or null when the time isn't announced.",
+          "readOnly": true,
+          "title": "Release At Utc"
+        }
+      },
+      "required": [
+        "id",
+        "artist_ids",
+        "types",
+        "time_confirmed",
+        "release_at_utc"
+      ],
+      "title": "Release",
+      "type": "object"
+    },
+    "ReleaseStatus": {
+      "enum": [
+        "scheduled",
+        "tba",
+        "postponed",
+        "cancelled",
+        "released"
+      ],
+      "title": "ReleaseStatus",
+      "type": "string"
+    },
+    "ReleaseType": {
+      "description": "Release categories the user can pick in Settings. A release can have several.",
+      "enum": [
+        "comeback",
+        "debut",
+        "pre_release",
+        "repackage",
+        "re_debut",
+        "japanese_release",
+        "english_release",
+        "chinese_release",
+        "ost",
+        "collab",
+        "feature",
+        "special_single",
+        "digital_single",
+        "single",
+        "album",
+        "ep",
+        "remix",
+        "alt_version",
+        "mv_only",
+        "teaser",
+        "member_solo"
+      ],
+      "title": "ReleaseType",
+      "type": "string"
+    },
+    "SourceRef": {
+      "properties": {
+        "name": {
+          "examples": [
+            "kpopcomebacks"
+          ],
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "url": {
+          "pattern": "^https?://",
+          "title": "Url",
+          "type": "string"
+        },
+        "seen_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Seen At"
+        }
+      },
+      "required": [
+        "name",
+        "url"
+      ],
+      "title": "SourceRef",
+      "type": "object"
+    }
+  },
+  "description": "Top level of ``releases.json``.",
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "releases": {
+      "items": {
+        "$ref": "#/$defs/Release"
+      },
+      "title": "Releases",
+      "type": "array"
+    }
+  },
+  "required": [
+    "generated_at",
+    "releases"
+  ],
+  "title": "ReleaseFeed",
+  "type": "object"
+}

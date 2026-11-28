@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Artist": {
+      "description": "An entry in the artist directory (``artists.json``).",
+      "properties": {
+        "id": {
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "display_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Shorter name for event titles, e.g. 'TXT'",
+          "title": "Display Name"
+        },
+        "aliases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "kind": {
+          "$ref": "#/$defs/ArtistKind",
+          "default": "group"
+        },
+        "spotify_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Spotify Ids",
+          "type": "array"
+        },
+        "genres": {
+          "items": {
+            "$ref": "#/$defs/Genre"
+          },
+          "minItems": 1,
+          "title": "Genres",
+          "type": "array"
+        },
+        "flags": {
+          "description": "Curated flag countries, origin first. Never inferred from '(JP)' tags.",
+          "items": {
+            "description": "ISO 3166-1 alpha-2 country code",
+            "pattern": "^[A-Z]{2}$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Flags",
+          "type": "array"
+        },
+        "parent_ids": {
+          "description": "Groups this artist is a member or sub-unit of",
+          "items": {
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "title": "Parent Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "genres",
+        "flags"
+      ],
+      "title": "Artist",
+      "type": "object"
+    },
+    "ArtistKind": {
+      "enum": [
+        "group",
+        "subunit",
+        "soloist",
+        "band",
+        "duo",
+        "project",
+        "virtual"
+      ],
+      "title": "ArtistKind",
+      "type": "string"
+    },
+    "Genre": {
+      "description": "Music scenes the user can pick in Settings.",
+      "enum": [
+        "kpop",
+        "jpop",
+        "cpop",
+        "tpop",
+        "ppop",
+        "vpop",
+        "ipop",
+        "mpop",
+        "k-hiphop-rnb",
+        "k-indie-band",
+        "j-rock-anime",
+        "virtual-idol"
+      ],
+      "title": "Genre",
+      "type": "string"
+    }
+  },
+  "description": "Top level of ``artists.json``.",
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "artists": {
+      "items": {
+        "$ref": "#/$defs/Artist"
+      },
+      "title": "Artists",
+      "type": "array"
+    }
+  },
+  "required": [
+    "generated_at",
+    "artists"
+  ],
+  "title": "ArtistDirectory",
+  "type": "object"
+}
