@@ -72,6 +72,20 @@
           },
           "title": "Parent Ids",
           "type": "array"
+        },
+        "debut_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Debut (groups) or solo debut (soloists), for anniversaries. From the K-pop Wiki infobox or MusicBrainz begin dates of groups.",
+          "title": "Debut Date"
         }
       },
       "required": [
@@ -109,7 +123,18 @@
         "mpop",
         "k-hiphop-rnb",
         "k-indie-band",
+        "k-ost",
+        "k-edm",
         "j-rock-anime",
+        "j-indie",
+        "j-rnb",
+        "j-ost",
+        "j-edm",
+        "c-indie",
+        "c-rnb",
+        "c-ost",
+        "c-edm",
+        "t-rnb",
         "virtual-idol"
       ],
       "title": "Genre",
