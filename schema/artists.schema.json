@@ -86,6 +86,10 @@
           "default": null,
           "description": "Debut (groups) or solo debut (soloists), for anniversaries. From the K-pop Wiki infobox or MusicBrainz begin dates of groups.",
           "title": "Debut Date"
+        },
+        "links": {
+          "$ref": "#/$defs/ArtistLinks",
+          "description": "Where the directory found this artist (links only, no copied content)"
         }
       },
       "required": [
@@ -109,6 +113,54 @@
       ],
       "title": "ArtistKind",
       "type": "string"
+    },
+    "ArtistLinks": {
+      "description": "The artist's own page on each directory source, so the apps can link to it.",
+      "properties": {
+        "kpopwiki": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "K-pop Wiki page title, e.g. 'Liz (IVE)'",
+          "title": "Kpopwiki"
+        },
+        "kprofiles": {
+          "anyOf": [
+            {
+              "pattern": "^https://kprofiles\\.com/",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "kprofiles profile URL",
+          "title": "Kprofiles"
+        },
+        "musicbrainz": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f-]{36}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "MusicBrainz artist ID",
+          "title": "Musicbrainz"
+        }
+      },
+      "title": "ArtistLinks",
+      "type": "object"
     },
     "Genre": {
       "description": "Music scenes the user can pick in Settings.",
