@@ -96,6 +96,15 @@
           "description": "Debut (groups) or solo debut (soloists), for anniversaries. From the K-pop Wiki infobox or MusicBrainz begin dates of groups.",
           "title": "Debut Date"
         },
+        "merged_ids": {
+          "description": "IDs of duplicates merged into this artist: whoever followed one of them follows this artist",
+          "items": {
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "title": "Merged Ids",
+          "type": "array"
+        },
         "links": {
           "$ref": "#/$defs/ArtistLinks",
           "description": "Where the directory found this artist (links only, no copied content)"
