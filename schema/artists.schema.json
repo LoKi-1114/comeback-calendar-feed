@@ -73,6 +73,15 @@
           "title": "Parent Ids",
           "type": "array"
         },
+        "former_parent_ids": {
+          "description": "Groups this artist has left",
+          "items": {
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "title": "Former Parent Ids",
+          "type": "array"
+        },
         "debut_date": {
           "anyOf": [
             {
@@ -157,6 +166,19 @@
           "default": null,
           "description": "MusicBrainz artist ID",
           "title": "Musicbrainz"
+        },
+        "commons": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Wikimedia Commons file name of a free-licence photo, e.g. 'IVE 2024.jpg'. Its page (commons.wikimedia.org/wiki/File:...) names the author and licence to credit.",
+          "title": "Commons"
         }
       },
       "title": "ArtistLinks",
