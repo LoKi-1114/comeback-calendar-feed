@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Comeback Calendar//Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Comeback Calendar: C-OST
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rel_d3f793687568@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261021T100100Z
+DTEND:20261021T100200Z
+SUMMARY:🇨🇳 HOYO-MiX "Genshin Impact - A Lyght of the Mone for Thee" R
+ elease
+DESCRIPTION:Type: ost\, ep\nRelease time: 18:00 CST (estimated\, no officia
+ l time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-grou
+ p/94edc739-8de8-444a-9759-5cdbfd6d1b8d
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_4a163040fada@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261022T100100Z
+DTEND:20261022T100200Z
+SUMMARY:🇨🇳 Diamond Zhang "我护我 (《尚公主》影视剧暮晚
+ 摇人物主题曲)" Release
+DESCRIPTION:Type: ost\, single\nRelease time: 18:00 CST (estimated\, no off
+ icial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-
+ group/48e2996f-3bdf-4bb1-b37a-2bea2b347c58
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_f3e8212d5b1e@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261030T100100Z
+DTEND:20261030T100200Z
+SUMMARY:🇨🇳 Jane Zhang "心湖" Release
+DESCRIPTION:Type: ost\, single\nRelease time: 18:00 CST (estimated\, no off
+ icial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-
+ group/f3b780c0-a22e-4718-958d-794b9fed16a2
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_74914cd043a7@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261103T100100Z
+DTEND:20261103T100200Z
+SUMMARY:🇨🇳 Silence Wang "联名2" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 CST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/296fc7b1-e8d6-4fd7-9d0b-56a24cf3e641
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_015a84476bf0@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261112T100100Z
+DTEND:20261112T100200Z
+SUMMARY:🇨🇳 HOYO-MiX "Gambit" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 CST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/adb6e6cd-2f79-4b24-a082-266cff451a11
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_d9702ac3ed80@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261112T100100Z
+DTEND:20261112T100200Z
+SUMMARY:🇨🇳 HOYO-MiX "Honkai: Star Rail - Let There Be Laughter\, Part
+  3" Release
+DESCRIPTION:Type: ost\, album\nRelease time: 18:00 CST (estimated\, no offi
+ cial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-g
+ roup/5b292ac1-0ebb-4aaf-b4fa-585fdf3e4339
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_7bdb9c05f173@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261129T100100Z
+DTEND:20261129T100200Z
+SUMMARY:🇨🇳 HOYO-MiX "Triple Threat" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 CST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/d2b54d22-7ad9-445d-aea2-28dc32743a6b
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_eb6c801d4e26@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261201T100100Z
+DTEND:20261201T100200Z
+SUMMARY:🇨🇳 Zhou Shen "生如歌" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 CST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/8fb93204-b415-47f5-969a-0933ddb6e64b
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_620fae77f84f@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261204T100100Z
+DTEND:20261204T100200Z
+SUMMARY:🇨🇳 HOYO-MiX "星布谷地 - 居谷地，见繁星：PV原声
+ 集" Release
+DESCRIPTION:Type: ost\, album\nRelease time: 18:00 CST (estimated\, no offi
+ cial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-g
+ roup/a3f1ae10-642c-4875-bd13-f8233a877b34
+END:VEVENT
+END:VCALENDAR

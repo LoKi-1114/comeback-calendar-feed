@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Comeback Calendar//Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Comeback Calendar: V-pop
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rel_52eb5a0e2f13@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261028T110100Z
+DTEND:20261028T110200Z
+SUMMARY:🇻🇳 tlinh "người điên NẶNG (Hysteria)" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 +07 (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/e7d25781-2d46-4792-bc8e-cd98e953c5d2
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_4185fa7db14c@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261031T110100Z
+DTEND:20261031T110200Z
+SUMMARY:🇻🇳 Trúc Nhân "Tân Mùi" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 +07 (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/69acde6c-078e-45ef-a42b-fd369113afc9
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_21d52b262aee@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261119T110100Z
+DTEND:20261119T110200Z
+SUMMARY:🇻🇳 Orange "DADOI" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 +07 (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/a2093167-19c0-411b-8121-080c5b814c31
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_22c2a0be3342@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261120T090100Z
+DTEND:20261120T090200Z
+SUMMARY:🇯🇵 TONYBAO "stay another day" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/f7aa0f47-3582-4845-ab99-c756f557d969
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_9dae38c7379c@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261126T110100Z
+DTEND:20261126T110200Z
+SUMMARY:🇻🇳 Hoàng Thùy Linh "THUỲ" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 +07 (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/df99e8e2-3cb9-40df-8b4e-2ef176774367
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_d61307a491ab@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261203T110100Z
+DTEND:20261203T110200Z
+SUMMARY:🇻🇳 Sơn Tùng M-TP "Supercar" Release
+DESCRIPTION:Type: comeback\nRelease time: 18:00 +07 (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/december-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_8f0fc847e248@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261208T110100Z
+DTEND:20261208T110200Z
+SUMMARY:🇻🇳 tlinh "cho phép yeu" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 +07 (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/762a28a4-91b4-4977-8b95-c3b9ce686795
+END:VEVENT
+END:VCALENDAR

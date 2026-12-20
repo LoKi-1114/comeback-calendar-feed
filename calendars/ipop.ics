@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Comeback Calendar//Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Comeback Calendar: Indonesian pop
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rel_22020b2dafcc@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261024T110100Z
+DTEND:20261024T110200Z
+SUMMARY:🇮🇩 JKT48 "Ayo Senyumlah" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 WIB (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/3b634a5a-9bae-465f-8b00-3d4be19066c0
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_5a469a1dad3e@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261110T110100Z
+DTEND:20261110T110200Z
+SUMMARY:🇮🇩 Riyandi Kusuma "Winter Path" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 WIB (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/a58445b1-1a4f-4b0e-9bd9-26c549b09063
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_b8cd7d7bbc28@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261112T110100Z
+DTEND:20261112T110200Z
+SUMMARY:🇮🇩 Yovie Widianto x Tiara Andini x Ziva Magnolya "Aku\, Dirim
+ u\, Dirinya" Release
+DESCRIPTION:Type: collab\, single\nRelease time: 18:00 WIB (estimated\, no 
+ official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/relea
+ se-group/3cda967c-a647-4557-a6b8-c996016ce9db
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_c8b5dae42163@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261120T110100Z
+DTEND:20261120T110200Z
+SUMMARY:🇮🇩 SEEN "Karma" Release
+DESCRIPTION:Type: comeback\nRelease time: 18:00 WIB (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/november-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_6058f181f0ff@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261124T110100Z
+DTEND:20261124T110200Z
+SUMMARY:🇮🇩 Riyandi Kusuma "A Love to Remember" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 WIB (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/92136f0f-5909-4f35-9f80-28b5945782d7
+END:VEVENT
+END:VCALENDAR

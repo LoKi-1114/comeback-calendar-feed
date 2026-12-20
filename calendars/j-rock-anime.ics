@@ -1,0 +1,1435 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Comeback Calendar//Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Comeback Calendar: J-rock and anime
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rel_0288e8c585d3@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261021T090100Z
+DTEND:20261021T090200Z
+SUMMARY:🇯🇵 syrup16g "Canon Feel" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/b4592458-a07e-4e18-944e-4e5e47f9263e
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_34b692bd3615@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261021T090100Z
+DTEND:20261021T090200Z
+SUMMARY:🇯🇵 GLAY "旅する理由を待ちながら" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/9dc1be96-bebb-495a-853d-7913f669030c
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_42ecf7edda0d@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261021T090100Z
+DTEND:20261021T090200Z
+SUMMARY:🇯🇵 SPYAIR "BEST OF ANIME" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/0e56bcf7-5a77-46ee-962e-f9a333634839
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_5b52d07da137@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261021T090100Z
+DTEND:20261021T090200Z
+SUMMARY:🇯🇵 r-906 "ハルシネイション" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/3dffb168-df3c-4a4d-8192-f2a4d47462fa
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_5b6fd75f04c9@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261021T090100Z
+DTEND:20261021T090200Z
+SUMMARY:🇯🇵 glamscure "pilgrimage" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/96441c07-87f8-4376-a5a5-54d05d9a671e
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_620329bf6332@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261021T090100Z
+DTEND:20261021T090200Z
+SUMMARY:🇯🇵 ん・フェニ "ビンテージマンション" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/e7c42276-5ca8-42ba-b85d-34516d87d28c
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_c6ada7dcb397@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261021T090100Z
+DTEND:20261021T090200Z
+SUMMARY:🇯🇵 Luciela "Drawing in the Cold Silence" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/60e89772-1e41-4faf-8f68-f00ba0e36c0a
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_404960ea32ff@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261021T100100Z
+DTEND:20261021T100200Z
+SUMMARY:🇨🇳 Luo Tianyi "人间小书童" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 CST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/285cd0f8-2124-49b4-a825-de5aa0010245
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_5ff9e8b79a55@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261022T090100Z
+DTEND:20261022T090200Z
+SUMMARY:🇯🇵 Kasane Teto "指先の熱 -Piano Arrange-" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/a0961fc5-22da-49dc-9938-102a9a2cb0a8
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_df056df4d98a@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261022T100100Z
+DTEND:20261022T100200Z
+SUMMARY:🇨🇳 Luo Tianyi "岁星十二辞" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 CST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/e0c01fbc-a5f4-4836-82c9-2ea1bbdd3798
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_1b92ff81a7bb@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261023T090100Z
+DTEND:20261023T090200Z
+SUMMARY:🇲🇽 Hoshinoha "TV Girlfriend" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 KST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/fa08d18f-659a-438c-b352-58722de06b5d
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_2d4171d07903@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261023T090100Z
+DTEND:20261023T090200Z
+SUMMARY:🇯🇵 METALVERSE "Shoot Shoot Shoot" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/87f916ea-d12b-46b3-90d6-8d7079673b11
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_78463651ac8e@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261023T090100Z
+DTEND:20261023T090200Z
+SUMMARY:🇦🇺 Kevin Penkin "MADE IN ABYSS ORIGINAL SOUNDTRACK 4" Release
+DESCRIPTION:Type: ost\, album\nRelease time: 18:00 KST (estimated\, no offi
+ cial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-g
+ roup/39187e8b-384a-428f-9553-98b07562bda9
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_9bd24dbc401a@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261023T090100Z
+DTEND:20261023T090200Z
+SUMMARY:🇯🇵 Joe Hisaishi "Sanctuary ~ The Master of the Tomb" Release
+DESCRIPTION:Type: ost\, single\nRelease time: 18:00 JST (estimated\, no off
+ icial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-
+ group/246d99c7-633f-4196-9b1f-c991a5575076
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_b2efbf94cf61@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261023T090100Z
+DTEND:20261023T090200Z
+SUMMARY:🇺🇸 Canary Complex "BEL ESPRIT" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 KST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/6698e6f1-a535-488f-8ed0-18b56895a341
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_1fce6b8a4394@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261023T100100Z
+DTEND:20261023T100200Z
+SUMMARY:🇨🇳 Luo Tianyi "四季回响" Release
+DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 CST (estimated\, no of
+ ficial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release
+ -group/cc6de297-d5b8-4016-b4ef-b1c30a34bf4d
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_c8615aa79412@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261023T100100Z
+DTEND:20261023T100200Z
+SUMMARY:🇨🇳 Luo Tianyi "予·浅 (精选集)" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 CST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/54e51879-0d57-4929-837f-53b924926b8e
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_d30f285f5e86@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261023T100100Z
+DTEND:20261023T100200Z
+SUMMARY:🇨🇳 Luo Tianyi "小偷" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 CST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/1a7152c8-b2a6-4095-8191-80b2159f063c
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_fba6debc455e@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261023T100100Z
+DTEND:20261023T100200Z
+SUMMARY:🇨🇳 Luo Tianyi "相思烬" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 CST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/2b800f43-558e-4bca-86bc-4bf869e09f8f
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_0759e7a88e3c@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261024T090100Z
+DTEND:20261024T090200Z
+SUMMARY:🇯🇵 まわりみち "残音" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/9245f5f5-a4c0-45e2-b463-fe3937176996
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_472f9503f559@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261024T090100Z
+DTEND:20261024T090200Z
+SUMMARY:🇯🇵 Ado "患者A" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/3ef89565-467c-4f02-a7dc-026cc98a1d7f
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_8ca453c728bf@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261024T090100Z
+DTEND:20261024T090200Z
+SUMMARY:🇯🇵 Vane Lily "La Marea Sube" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/81e3a29b-77ef-40ee-b64d-d43066bfda53
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_57ff5aad98da@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261025T090100Z
+DTEND:20261025T090200Z
+SUMMARY:🇯🇵 irucaice "HAPPY ICECREAM BOX" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/47f86aae-6aa2-44e6-9d32-c28d2938c1c6
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_6f80a853a58f@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261025T090100Z
+DTEND:20261025T090200Z
+SUMMARY:🇯🇵 Noah "Lacunae" Release
+DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 JST (estimated\, no of
+ ficial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release
+ -group/406598a1-1df0-4d8b-8310-1a8e4dab626e
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_9f4624c82e4f@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261025T090100Z
+DTEND:20261025T090200Z
+SUMMARY:🇯🇵 Noah "D:EXECUTOR" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/2596b52b-f362-4fef-8215-2b5e6140b36e
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_c247d5058b84@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261025T090100Z
+DTEND:20261025T090200Z
+SUMMARY:🇪🇸 zeroth "bound by our decay" Release
+DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 KST (estimated\, no of
+ ficial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release
+ -group/844c376e-7a57-48dd-85c9-96ce98c9dfe2
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_d7f44ed84c16@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261025T090100Z
+DTEND:20261025T090200Z
+SUMMARY:🇯🇵 暁Records "NegativeThrive" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/4011819b-fe7e-44b5-b511-ddd2c1e0ddbd
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_38495e82b089@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261026T090100Z
+DTEND:20261026T090200Z
+SUMMARY:🇯🇵 TREVØR "The Nexus" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/d3035e19-aece-4ce9-9493-57691059d128
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_fa26cf25ca91@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261026T090100Z
+DTEND:20261026T090200Z
+SUMMARY:🇺🇸 thquib "Hayloft" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 KST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/b66f8bbe-497c-4d23-9159-801792870111
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_07e5554e6295@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261028T090100Z
+DTEND:20261028T090200Z
+SUMMARY:🇯🇵 Giga "はぴらきちゅー" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/fce3f111-13ec-4151-9a00-973d55665429
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_0b332e51d8e9@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261028T090100Z
+DTEND:20261028T090200Z
+SUMMARY:🇯🇵 Kenji Kawai "Code Geass: Rozé of the Recapture Original S
+ oundtrack EP" Release
+DESCRIPTION:Type: ost\, ep\nRelease time: 18:00 JST (estimated\, no officia
+ l time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-grou
+ p/1e14066f-2b30-4e88-9dad-dfbaeba0870e
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_3a738c77470f@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261028T090100Z
+DTEND:20261028T090200Z
+SUMMARY:🇯🇵 BAND-MAID "SPIN" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/295fd3ce-2247-4e58-8703-0cc178e548a5
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_678eb479995a@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261028T090100Z
+DTEND:20261028T090200Z
+SUMMARY:🇯🇵 Kenji Kawai "Code Geass Dakkan no Rozé Original Soundtrac
+ k" Release
+DESCRIPTION:Type: ost\, album\nRelease time: 18:00 JST (estimated\, no offi
+ cial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-g
+ roup/a2a7cd8d-d3c6-416f-9b89-a9e43c10ecbd
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_79d36d647289@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261028T090100Z
+DTEND:20261028T090200Z
+SUMMARY:🇯🇵 Meiji Electric Girls Band "TVアニメ『二十世紀電
+ 氣目録-ユーレカ・エヴリカ-』震天動地大音楽" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/74ec5f20-5f3e-4a0f-87e7-3695b33537d6
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_a3aa92de74e3@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261028T090100Z
+DTEND:20261028T090200Z
+SUMMARY:🇯🇵 DEZERT "DEZERT" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/6542b129-73db-4c68-a35c-b76ff159731d
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_aa8933b35982@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261028T090100Z
+DTEND:20261028T090200Z
+SUMMARY:🇯🇵 Eir Aoi "Scrapping and Building" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/077dd2da-cb48-475d-9e95-a1574d6f714c
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_cd96a6cbd310@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261028T090100Z
+DTEND:20261028T090200Z
+SUMMARY:🇯🇵 RADWIMPS "娑婆堕罵 -Shabadaba-" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/06e04351-8523-456b-a21d-763f5397155c
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_d015202d2a90@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261028T090100Z
+DTEND:20261028T090200Z
+SUMMARY:🇯🇵 HoneyWorks "ほめてよ、ほまれ" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/12261e25-394b-4e9a-9676-52c2debe7845
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_4a145bf8ed23@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261029T090100Z
+DTEND:20261029T090200Z
+SUMMARY:🇺🇸 Anamanaguchi "Sucker Punch" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 KST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/30e5340a-e65c-4cd0-92e1-0690ae67e283
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_d95ec3de0dbc@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261029T090100Z
+DTEND:20261029T090200Z
+SUMMARY:🇯🇵 MIMI "ミステリー" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/f97fb689-dd38-432e-9349-20a06c53714c
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_3103856deb45@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261030T090100Z
+DTEND:20261030T090200Z
+SUMMARY:🇯🇵 HOWL "The Kill" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/e582b21e-e1f5-4cfc-bcfc-759955076132
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_720d31a2cb38@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261030T090100Z
+DTEND:20261030T090200Z
+SUMMARY:🇯🇵 POLKADOT STINGRAY "無礼な！" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/3b7556c3-0b7f-4105-8b71-9d288d650401
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_c9237398d2ae@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261030T090100Z
+DTEND:20261030T090200Z
+SUMMARY:🇯🇵 Masaru Yokoyama "姫様“拷問”の時間です (Origin
+ al Soundtrack)" Release
+DESCRIPTION:Type: ost\, album\nRelease time: 18:00 JST (estimated\, no offi
+ cial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-g
+ roup/e54c30ac-5b9f-467c-82bf-d6754edbe3f8
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_d0e50bd2ed4b@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261030T090100Z
+DTEND:20261030T090200Z
+SUMMARY:🇯🇵 ONE OK ROCK "Unreleased Collection - Japan Exclusive" Rele
+ ase
+DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 JST (estimated\, no of
+ ficial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release
+ -group/f5875945-ea7a-4020-baa0-cd89d536cc61
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_d2f5441f7229@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261030T090100Z
+DTEND:20261030T090200Z
+SUMMARY:🇯🇵 ONE OK ROCK "A Decade Of Greatest Hits (2015-2025)" Releas
+ e
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/8e39d8fe-055f-4530-80fb-7b43d9c76dd8
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_df9f08fc1672@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261030T090100Z
+DTEND:20261030T090200Z
+SUMMARY:🇯🇵 Shiina Natsukawa x HoneyWorks "原宿deいちご☆オレ"
+  Release
+DESCRIPTION:Type: collab\, single\nRelease time: 18:00 JST (estimated\, no 
+ official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/relea
+ se-group/e3f3d4b2-8b3c-48bc-864b-d69c7850a6e9
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_e285a58efbef@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261030T090100Z
+DTEND:20261030T090200Z
+SUMMARY:🇲🇽 Hoshinoha "Elephant Girl" Release
+DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 KST (estimated\, no of
+ ficial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release
+ -group/fe38c56c-4883-4fdb-9e7a-720a347a5cdc
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_46db7ce6be33@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261101T090100Z
+DTEND:20261101T090200Z
+SUMMARY:🇯🇵 ____natural "新時代コミュニケーション (2026 ve
+ r.)" Release
+DESCRIPTION:Type: comeback\, ep\, alt version\nRelease time: 18:00 JST (est
+ imated\, no official time yet)\nSources:\n- musicbrainz: https://musicbrai
+ nz.org/release-group/a57218b2-8bd4-4e43-9658-6f8b44bf51c8
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_98fab9add853@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261102T090100Z
+DTEND:20261102T090200Z
+SUMMARY:🇯🇵 ReoNa "Wake Me Up" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/d570a68e-4094-4fef-b0d0-7428b3721437
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_a82f75f2f585@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261102T090100Z
+DTEND:20261102T090200Z
+SUMMARY:🇯🇵 Spitz "キツネノボタン" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/b7f9ab1b-f321-4715-b776-64212a5a0f0b
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_4584624f5225@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261103T090100Z
+DTEND:20261103T090200Z
+SUMMARY:🇯🇵 Vane Lily "Garden of Eden" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/079f7b7c-142a-4381-bb40-75cc56fab8e3
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_745529b48de1@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261103T090100Z
+DTEND:20261103T090200Z
+SUMMARY:🇯🇵 watashinokoko "〈怪談歌謡録〉禍虚霊 -かこれ
+ い-" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/53e8fbf3-152c-437a-b5eb-462c05040147
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_0a6410bc7b58@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261104T090100Z
+DTEND:20261104T090200Z
+SUMMARY:🇯🇵 Naoki Satō "ゴジラ-0.0 オリジナルサウンドト
+ ラック" Release
+DESCRIPTION:Type: ost\, album\nRelease time: 18:00 JST (estimated\, no offi
+ cial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-g
+ roup/02457293-d296-4e17-a234-aed3115fe7ec
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_38800ae8002e@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261104T090100Z
+DTEND:20261104T090200Z
+SUMMARY:🇯🇵 TK "アシデマトイ" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/5f4d3af7-df7d-467b-8a74-cd14199740e6
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_535edb1073fb@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261104T090100Z
+DTEND:20261104T090200Z
+SUMMARY:🇯🇵 Tatsuya Kitani "PURE" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/c2e561c3-6b82-4829-b94d-ac77d2cbb930
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_717e9d28e63f@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261104T090100Z
+DTEND:20261104T090200Z
+SUMMARY:🇯🇵 angela "スタチャまみれ?!" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/7c5e936f-98b6-40d6-94a1-ef54d8c789c3
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_b2c5bdf4c73e@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261104T090100Z
+DTEND:20261104T090200Z
+SUMMARY:🇯🇵 XANVALA "CRITICAL" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/6b6db9c1-92e2-48c7-8b0a-d519e9f9249e
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_bb7d6e891aeb@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261104T090100Z
+DTEND:20261104T090200Z
+SUMMARY:🇯🇵 Vaundy "僕らの事にさせて" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/ea357bf3-7452-4540-bb8a-267d99b1b970
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_eec975fac78c@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261104T090100Z
+DTEND:20261104T090200Z
+SUMMARY:🇯🇵 Tatsuya Kitani "DEKAI" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/ee5f5bb2-069a-4aa1-9081-019ab0a1c6cc
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_42247a788df0@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261105T090100Z
+DTEND:20261105T090200Z
+SUMMARY:🇯🇵 Ado "シンカ" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/6b628ad4-27b4-4bff-8d5c-bf799777c17c
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_2b6f2be9a4b9@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261106T090100Z
+DTEND:20261106T090200Z
+SUMMARY:🇯🇵 Joe Hisaishi "The Boy and the Heron: Symphonic Suite for P
+ iano and Orchestra" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/a861d747-3c9b-4786-a114-e4f45850c220
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_8521a0e46e8b@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261106T090100Z
+DTEND:20261106T090200Z
+SUMMARY:🇯🇵 Lilas "Start of Something New (Lilas version)" Release
+DESCRIPTION:Type: comeback\, single\, alt version\nRelease time: 18:00 JST 
+ (estimated\, no official time yet)\nSources:\n- musicbrainz: https://music
+ brainz.org/release-group/1671c48f-311f-4600-8337-e0d1be07e260
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_a667cc81843e@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261106T090100Z
+DTEND:20261106T090200Z
+SUMMARY:🇯🇵 HWAAStyle "SIREN SONG" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/a19818a3-3eb0-4c57-bfd2-2331ee4531d4
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_ae1f1bd9292f@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261106T090100Z
+DTEND:20261106T090200Z
+SUMMARY:🇦🇺 vai5000 "焼く焼く!" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 KST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/b33a6fb2-ac4d-482b-a18d-eedc9cd84b3d
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_2a275473131f@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261111T090100Z
+DTEND:20261111T090200Z
+SUMMARY:🇯🇵 MyGO!!!!! "世点彩" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/4c0c0fb9-6d92-4cd0-b4cc-eb32d0c46093
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_99d676d52e21@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261111T090100Z
+DTEND:20261111T090200Z
+SUMMARY:🇯🇵 TREVØR "EGO DEATH" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/10081241-d2e8-422a-a4d5-d7cd2fdd877d
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_99e1a8827390@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261111T090100Z
+DTEND:20261111T090200Z
+SUMMARY:🇯🇵 Amala "Tokyo Petrichor" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/780c147d-ed1c-4061-83b4-bed0a531159e
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_b720be759e43@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261111T090100Z
+DTEND:20261111T090200Z
+SUMMARY:🇯🇵 Starlight Kukugumi "Star Tales" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/a2f9733a-403b-4485-938f-552942353307
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_efc742be9f86@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261111T090100Z
+DTEND:20261111T090200Z
+SUMMARY:🇯🇵 SHAZNA "桃玉" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/60c18c16-1c0a-4562-a80d-926703a4983f
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_3232f2e64ac5@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261113T090100Z
+DTEND:20261113T090200Z
+SUMMARY:🇯🇵 TREVØR "The Reaper" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/e8a9004e-53a6-47bd-aaf0-89e067a601db
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_39d08c44f9c2@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261113T090100Z
+DTEND:20261113T090200Z
+SUMMARY:🇯🇵 Taidada "さよならフライデー" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/94507754-df13-4cb9-aa5c-2353d37761a9
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_9d908a049d8e@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261115T090100Z
+DTEND:20261115T090200Z
+SUMMARY:🇯🇵 郷ひろみ x ATARASHII GAKKO! "お嫁サンバ - From TH
+ E FIRST TAKE" Release
+DESCRIPTION:Type: collab\, single\nRelease time: 18:00 JST (estimated\, no 
+ official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/relea
+ se-group/35f82123-0649-4b0d-a6c8-4af75b25c5ce
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_c97d1d73120c@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261115T090100Z
+DTEND:20261115T090200Z
+SUMMARY:🇯🇵 Sherbet "MINK" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/f831ea87-94ae-4a20-88bc-3480745a645e
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_2429a0a5fbea@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261118T090100Z
+DTEND:20261118T090200Z
+SUMMARY:🇯🇵 sumika "エンバートーチ／はじまりのさよな
+ ら／Umm" Release
+DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 JST (estimated\, no of
+ ficial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release
+ -group/70e61841-c820-4dfc-946d-83d36c3825fc
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_33d1605228be@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261118T090100Z
+DTEND:20261118T090200Z
+SUMMARY:🇯🇵 indigo la End "遥かな最低" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/a547aa8a-095f-46e9-a7be-27cb131d34e6
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_4f49b52a2fb1@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261118T090100Z
+DTEND:20261118T090200Z
+SUMMARY:🇯🇵 ASCA "Remedy / Double Wings" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/f74a682a-1dbf-4cf3-8986-ca3d0c0c9f18
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_c5f026892f42@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261118T090100Z
+DTEND:20261118T090200Z
+SUMMARY:🇯🇵 椎名もた "少女A" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/4f6062af-ae2d-4865-9831-c2496d966833
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_d3825912cbed@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261118T090100Z
+DTEND:20261118T090200Z
+SUMMARY:🇯🇵 Ai Higuchi "備忘録" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/8f1db43e-f336-4e41-8b04-beffe1c79811
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_e753b955f5c1@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261118T090100Z
+DTEND:20261118T090200Z
+SUMMARY:🇯🇵 Asaka "GO! GO! RAILWAY!!" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/3c0a0442-354d-4ddb-9fbe-8e1ec5d60a30
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_2b68fd5ad08a@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261120T090100Z
+DTEND:20261120T090200Z
+SUMMARY:🇯🇵 Ajisai's Laboratory "僕のギター" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/6e6e261d-7b0e-43e9-b669-2101ccc60606
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_a34f889b8e54@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261120T090100Z
+DTEND:20261120T090200Z
+SUMMARY:🇯🇵 哀と凛人の無所属 "ドールハウス" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/3e17e67d-94e1-4b7e-b307-0016f123816a
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_05a2a303b015@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261121T090100Z
+DTEND:20261121T090200Z
+SUMMARY:🇯🇵 Kenji Kawai ""ARMORED TROOPER VOTOMS Die Graue Hexe" Origi
+ nal Motion Picture Soundtrack" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/44388086-f505-40e9-a1a9-c8fe44e68b74
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_52759075cc8d@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261121T090100Z
+DTEND:20261121T090200Z
+SUMMARY:🇯🇵 Amala "Amala (0822 (Studio Live 2026))" Release
+DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 JST (estimated\, no of
+ ficial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release
+ -group/d4a54567-749b-443a-9215-56b87cf8d919
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_53dc0290a48f@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261121T090100Z
+DTEND:20261121T090200Z
+SUMMARY:🇯🇵 TREVØR "Need You" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/b100153e-cfe8-4fc9-af73-7e20217b7178
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_e8d29afb7bc4@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261121T090100Z
+DTEND:20261121T090200Z
+SUMMARY:🇯🇵 supercell "夜と青" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/2549f3d5-bb63-4c58-a076-65805b0cde31
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_1670eafa1076@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261123T090100Z
+DTEND:20261123T090200Z
+SUMMARY:🇯🇵 Vane Lily "Again" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/27ee6a0a-b1d2-49dc-abe3-52d2beb9e461
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_d3d2ce2a2e00@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261124T090100Z
+DTEND:20261124T090200Z
+SUMMARY:🇯🇵 MIMI "アフター・フレーバー" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/7ab3e37f-dfed-4448-9f7b-221cab652dcd
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_1548ad227f2c@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261125T090100Z
+DTEND:20261125T090200Z
+SUMMARY:🇯🇵 Tokyo Manaka "プアプア" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/26647200-4f53-4404-997c-f6d5415e11db
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_1bf0abec84ed@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261125T090100Z
+DTEND:20261125T090200Z
+SUMMARY:🇯🇵 Eve "AIYOU" Release
+DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 JST (estimated\, no of
+ ficial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release
+ -group/b7ef5d86-b4a6-4cac-9bca-98914e821586
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_3f61098b7dbc@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261125T090100Z
+DTEND:20261125T090200Z
+SUMMARY:🇯🇵 Passepied "TRANSLUCENT" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/d22fea76-3a85-4427-a661-c6e3d82e358e
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_57691d261164@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261125T090100Z
+DTEND:20261125T090200Z
+SUMMARY:🇯🇵 Kenichiro Suehiro "マジカル★エクスプローラー
+  オリジナルサウンドトラック" Release
+DESCRIPTION:Type: ost\, album\nRelease time: 18:00 JST (estimated\, no offi
+ cial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-g
+ roup/6d51195d-66df-48d5-8015-280a4d975845
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_741432146eb1@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261125T090100Z
+DTEND:20261125T090200Z
+SUMMARY:🇯🇵 Kaneyorimasaru "スーパーブルー" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/23e834a7-ca24-41be-a088-68462ffd9878
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_7832c1e99cdc@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261125T090100Z
+DTEND:20261125T090200Z
+SUMMARY:🇯🇵 鬱P "13" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/268fa951-af66-42b0-a9f3-04710de13ebe
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_8bc0f3289689@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261125T090100Z
+DTEND:20261125T090200Z
+SUMMARY:🇯🇵 Spitz "kettle" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/5b71ba66-bc07-46bd-92af-f9cace2e1268
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_ea8aef5e43ab@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261125T090100Z
+DTEND:20261125T090200Z
+SUMMARY:🇯🇵 Hironobu Kageyama x Yōko Takahashi "GOOD! RACORO" Release
+DESCRIPTION:Type: collab\, single\nRelease time: 18:00 JST (estimated\, no 
+ official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/relea
+ se-group/cf3044ed-d37e-4035-aa55-2450db21e324
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_48c177d20aa8@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261127T090100Z
+DTEND:20261127T090200Z
+SUMMARY:🇯🇵 Ai Sagasu Shadow "Affects" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/11f77aa6-7db9-4fc4-92c0-4d314824c458
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_58d993cf193d@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261127T090100Z
+DTEND:20261127T090200Z
+SUMMARY:🇯🇵 Kenichiro Suehiro "TVアニメ「Re:ゼロから始める
+ 異世界生活」4th season オリジナルサウンドトラック" Rele
+ ase
+DESCRIPTION:Type: ost\, album\nRelease time: 18:00 JST (estimated\, no offi
+ cial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-g
+ roup/c7810106-0286-4337-b6eb-6a7879b74435
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_34bc263bccc3@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261128T090100Z
+DTEND:20261128T090200Z
+SUMMARY:🇯🇵 Konomi Suzuki "Luster piece" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/e0ab494c-9c11-4055-802d-f1a6d5f9fc4a
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_3c611e28a57d@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261128T090100Z
+DTEND:20261128T090200Z
+SUMMARY:🇯🇵 DECO*27 "ジェスチャ" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/57b52a04-a842-4774-a56f-d4192a415916
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_b4661e1fcd1a@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261128T090100Z
+DTEND:20261128T090200Z
+SUMMARY:🇯🇵 Chenomio x d0tc0mmie "シュレーディンガーズ・ミ
+ ー" Release
+DESCRIPTION:Type: collab\, single\nRelease time: 18:00 JST (estimated\, no 
+ official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/relea
+ se-group/e0df8d6c-91a8-4c41-aa24-8f136539ef26
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_e77937c6adb1@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261128T090100Z
+DTEND:20261128T090200Z
+SUMMARY:🇯🇵 Evan Call "Frieren: Beyond Journey's End Season 2 - Piano 
+ (Original Soundtrack 葬送のフリーレン)" Release
+DESCRIPTION:Type: ost\, ep\nRelease time: 18:00 JST (estimated\, no officia
+ l time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-grou
+ p/41df14f5-42ca-46dd-baf6-dd65c0566983
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_4344963b602e@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261201T090100Z
+DTEND:20261201T090200Z
+SUMMARY:🇯🇵 Official Hige Dandism "エバーグリーン" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/13b3bc14-468d-42a3-b332-5e7bc7261d5a
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_157f5f1ce73c@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261202T090100Z
+DTEND:20261202T090200Z
+SUMMARY:🇯🇵 L’Arc〜en〜Ciel "総天然色" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/893c7d40-3e9c-49f7-826a-d37594015572
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_38a83d4af308@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261202T090100Z
+DTEND:20261202T090200Z
+SUMMARY:🇯🇵 Chinozo "メカニカルダンス" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/16b8a14a-774a-46d9-8fe9-0ea6491eac4c
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_976807a819c1@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261202T090100Z
+DTEND:20261202T090200Z
+SUMMARY:🇯🇵 LiSA "Lisa Best: Loud" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- wikipedia: https://en.wikipedia.org/wiki/
+ 2026_in_Japanese_music
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_af34f1c8a4ff@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261202T090100Z
+DTEND:20261202T090200Z
+SUMMARY:🇯🇵 HANABIE. "Umami" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- wikipedia: https://en.wikipedia.org/wiki/
+ 2026_in_Japanese_music
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_da8946b24f59@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261202T090100Z
+DTEND:20261202T090200Z
+SUMMARY:🇯🇵 まわりみち "ラビリンス" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/95237475-8d00-453e-b5db-82cc338f4848
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_4395dffb9961@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261203T090100Z
+DTEND:20261203T090200Z
+SUMMARY:🇦🇺 vai5000 "「name」" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 KST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/f921970c-6949-4c7d-b959-99d3c9ade0f5
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_89a1a9bec060@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261204T090100Z
+DTEND:20261204T090200Z
+SUMMARY:🇯🇵 Amala "2 Faces of the Same Coin" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/5462b05f-74ec-44af-b1b2-4f3d8213273c
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_89fe41f4f144@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261204T090100Z
+DTEND:20261204T090200Z
+SUMMARY:🇯🇵 Iyowa "ピース" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/23c7e206-1d18-4fab-9a9f-00cad438c268
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_c918f4b9bfe4@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261204T090100Z
+DTEND:20261204T090200Z
+SUMMARY:🇯🇵 d0tc0mmie "Breakthrough!" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/ca4fd061-27b0-4997-b321-a5a8125df884
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_0878ea55571a@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261205T090100Z
+DTEND:20261205T090200Z
+SUMMARY:🇯🇵 Taidada "ジェラート" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/d2f2456e-f0ff-4ada-aeac-2a4172a37eb3
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_97fe58c8ea29@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261205T090100Z
+DTEND:20261205T090200Z
+SUMMARY:🇺🇸 Yameii Online "Y4P" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 KST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/b45350af-13a0-45f5-a637-953e73c3487f
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_9599f40c97a7@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261206T090100Z
+DTEND:20261206T090200Z
+SUMMARY:🇺🇸 Mage-P "Staring Into It" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 KST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/1c1ab24b-d7b8-4750-83dd-88010ec9b124
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_3323d3d900a5@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261208T090100Z
+DTEND:20261208T090200Z
+SUMMARY:🇯🇵 MORE "Walking Without You" Release
+DESCRIPTION:Type: comeback\nRelease time: 18:00 KST (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/december-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_8e82e43291ca@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261208T090100Z
+DTEND:20261208T090200Z
+SUMMARY:🇺🇸🇯🇵 AmaLee x Takanashi Kiara "Firestarter" Release
+DESCRIPTION:Type: collab\, single\nRelease time: 18:00 KST (estimated\, no 
+ official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/relea
+ se-group/e1a0d887-8a9b-433c-b654-384cee9d7e76
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_29fdd2bc0f41@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261209T090100Z
+DTEND:20261209T090200Z
+SUMMARY:🇯🇵 MyGO!!!!! "叶有灯" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/7554855e-895b-490a-b19f-d1f4a03f649e
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_39ce0988a502@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261209T090100Z
+DTEND:20261209T090200Z
+SUMMARY:🇯🇵 ASIAN KUNG-FU GENERATION "Take The World Back Again" Relea
+ se
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/56a71382-5465-493d-8d3b-e98da91c0d6a
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_a44d73e79200@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261209T090100Z
+DTEND:20261209T090200Z
+SUMMARY:🇯🇵 NEMOPHILA "Michikarakusa" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- wikipedia: https://en.wikipedia.org/wiki/
+ 2026_in_Japanese_music
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_a5a9fddc6ab1@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261209T090100Z
+DTEND:20261209T090200Z
+SUMMARY:🇯🇵 SEKAI NO OWARI x Lilas "時が止まった日" Release
+DESCRIPTION:Type: collab\, single\nRelease time: 18:00 JST (estimated\, no 
+ official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/relea
+ se-group/e0c30ae0-5eeb-4328-9df4-e306d01d1a72
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_52be16e4e862@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261210T090100Z
+DTEND:20261210T090200Z
+SUMMARY:🇯🇵 ReoNa "あの頃死んでしまわなくてよかった" R
+ elease
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/0585251e-2bd8-41f8-b09e-ec662033ff61
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_af15aad3b5a9@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261210T090100Z
+DTEND:20261210T090200Z
+SUMMARY:🇯🇵 Lilas "The New World" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/5ce5a91a-06ec-4825-9f47-91b70ee896b5
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_11f1a0cc7e87@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261211T090100Z
+DTEND:20261211T090200Z
+SUMMARY:🇧🇷 Lepisa "Espelhos" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 KST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/c963bc5c-f382-4835-ab53-84aa290e72d4
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_9596cc0c797c@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261211T090100Z
+DTEND:20261211T090200Z
+SUMMARY:🇯🇵 amazarashi "Star Issue 01" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- wikipedia: https://en.wikipedia.org/wiki/
+ 2026_in_Japanese_music
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_f14160f20319@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261211T090100Z
+DTEND:20261211T090200Z
+SUMMARY:🇦🇺 Kevin Penkin "『劇場版 薬屋のひとりごと 亡妃
+ の秘宝』オリジナル・サウンドトラック" Release
+DESCRIPTION:Type: ost\, album\nRelease time: 18:00 KST (estimated\, no offi
+ cial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-g
+ roup/c6cc5ab6-87a1-4dae-b70c-4982dbb72b6b
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_f70de238bcd8@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261211T090100Z
+DTEND:20261211T090200Z
+SUMMARY:🇯🇵 JADE "Angel Of My Dreams 222 (feat. LARA [KATSEYE])" Relea
+ se
+DESCRIPTION:Type: comeback\nRelease time: 18:00 KST (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/december-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_c5a055e97ad0@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261212T090100Z
+DTEND:20261212T090200Z
+SUMMARY:🇯🇵 Taidada "ステイチューン" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/99213311-7904-4e92-b001-82ef9cb51f1c
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_4e4bff470f4a@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261213T090100Z
+DTEND:20261213T090200Z
+SUMMARY:🇯🇵 tricot "261213_turia_vo" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/fba45771-047a-4526-918f-69238dc8b964
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_7e945b10ee00@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261213T090100Z
+DTEND:20261213T090200Z
+SUMMARY:🇯🇵🇰🇷 MEME x Jo So Hyun x JEON DO EUN x UL "Someday at C
+ hristmas" Release
+DESCRIPTION:Type: collab\nRelease time: 18:00 KST (estimated\, no official 
+ time yet)\nSources:\n- kprofiles: https://kprofiles.com/december-2026-kpop
+ -comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_bca2576c7178@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261214T090100Z
+DTEND:20261214T090200Z
+SUMMARY:🇯🇵 Ai "CHANCE" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/f676bd06-153e-418e-b3f6-16ff51d66531
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_d7fc2183ce5b@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261214T090100Z
+DTEND:20261214T090200Z
+SUMMARY:🇯🇵 Kenshi Yonezu "春が灯り - When Spring Glows" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/601a2921-0280-4874-ab16-4a8e7badf24b
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_b34f83fbd5a3@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261216T090100Z
+DTEND:20261216T090200Z
+SUMMARY:🇯🇵 HoneyWorks "影響力∞アイドル" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/b7d75164-3370-4dee-95f0-9820a89e4431
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_ef0283034d51@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261216T090100Z
+DTEND:20261216T090200Z
+SUMMARY:🇯🇵 The Cro-Magnons "ジョニー・エスプレッソ" Releas
+ e
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 JST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/1a81d5cd-f346-43cd-b198-8658b3f4e4e4
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_45daf79cae0f@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261223T090100Z
+DTEND:20261223T090200Z
+SUMMARY:🇯🇵 MAN WITH A MISSION "The Circus" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- wikipedia: https://en.wikipedia.org/wiki/
+ 2026_in_Japanese_music
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_e9a0f6ab5d50@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261223T090100Z
+DTEND:20261223T090200Z
+SUMMARY:🇯🇵 Ado "Ado's Utattemita Album 2" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- wikipedia: https://en.wikipedia.org/wiki/
+ 2026_in_Japanese_music
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_2200a272f176@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261229T090100Z
+DTEND:20261229T090200Z
+SUMMARY:🇯🇵 Key "Summer Pockets Piano Arrange Album "ILLUMINA"" Releas
+ e
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/952ad34a-06a9-43a1-b383-d11322b32140
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_d06bf204aad9@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261229T090100Z
+DTEND:20261229T090200Z
+SUMMARY:🇯🇵 Key "anemoi キャラクターソング『Echo』" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/8f748187-f6d8-494e-8abb-290fc2353ddf
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_f4fa90ea3050@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20270115T090100Z
+DTEND:20270115T090200Z
+SUMMARY:🇯🇵 TREVØR "Oneirology" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/2920f38a-7266-4b23-b469-4b3d81b70598
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_1bcf2dfafe58@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20270120T090100Z
+DTEND:20270120T090200Z
+SUMMARY:🇯🇵 The Cro-Magnons "Hola! Leopardo" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/424e3538-53ee-480f-9e02-b5a8beb10d1e
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_74670d15a803@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20270217T090100Z
+DTEND:20270217T090200Z
+SUMMARY:🇯🇵 Ai "Who’s AI" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 JST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/ed9488ff-e51a-4450-b9c4-f928a54c982d
+END:VEVENT
+END:VCALENDAR

@@ -1,30 +1,29 @@
-# Feed build 2026-12-20 06:55 UTC
+# Feed build 2026-12-20 21:31 UTC
 
-- releases: 1424
-- scheduled: 44
+- releases: 1906
+- scheduled: 58
 - tba: 57
-- artists: 21593
+- artists: 21595
+- archived: 18029
+- concerts: 92
 
 ## Sources
 
 - kpopcomebacks: 3 pages, 185 entries
-- kpopwiki: 13 pages, 86 entries
+- kpopwiki: 13 pages, 87 entries
 - kprofiles: 1 pages, 601 entries
+- wikipedia: 3 pages, 62 entries
 
 ## Notes
 
-- sub-genres re-derived for 1373 artists
-- kpopwiki: 8434 infoboxes, 1 debut dates, 169 OST singers, 70 DJs; sorted into: k-edm 91, k-hiphop-rnb 256, k-indie-band 95, k-ost 161
-- kpopwiki: flags set from the infobox origin for 3 artists: HIIPE Princess: JP KR -> KR; Hi-Fi Un!corn: JP KR -> KR; ALI: JP -> KR
-- kpopwiki: 4 links that contradict the line-up removed: SANHA (sanha-astro) from ASTRO; Jun S (jun-s) from GHOST9; Anson Lo (anson-lo) from MIRROR (group); Ian (ian-cn) from MIRROR (group)
-- musicbrainz: 0 group members and 0 groups linked through their line-ups; 0 had a namesake's ID: ; 0 duplicates merged: ; 0 links by name only removed: 
-- musicbrainz: 30 new artists (tagged: c-edm 49, c-indie 167, c-ost 7, c-rnb 28, cpop 1465, ipop 149, j-edm 382, j-indie 574, j-ost 302, j-rnb 67, j-rock-anime 5001, jpop 2215, k-edm 33, k-hiphop-rnb 144, k-indie-band 138, k-ost 2, kpop 1511, mpop 47, ppop 281, t-rnb 6, tpop 132, virtual-idol 2, vpop 103)
-- musicbrainz: 1 entries shared an ID with another and lost it: Puzzle (puzzle)
-- musicbrainz: 4420 artists with a birthday
-- artist directory refreshed: 2 new from kpopwiki, 1 new from kprofiles-artists (listed: cpop 416, ipop 45, jpop 1084, ppop 95, tpop 311, vpop 19)
+- kpopwiki weekly artist check: 9113 listed, 2 new (0 with a debut date)
+- musicbrainz: 19210 releases of our artists in the dump
 - kpop.fandom.com: live robots.txt unreadable; using copy verified 2026-11-27
-- genre lists (334 entries): 86 artists sorted, 0 added
-- 8 credits settled between sources: 2026winterwithus:christmasrecipe: hui -> hui-pentagon; thepresent: yeojin -> yeojin-loossemble; ddddigitaldetoxdisco: maya -> maya-xg; saturnsavenue: swan -> swan-angels; deepwhite: jin-young -> jinyoung-b1a4; winterpropose: seowon -> seowon-2; mychristmasthecarol: yeojin -> yeojin-loossemble; 겨울의고백: seowon -> seowon-2
+- wikipedia: 42 entries of artists we don't have
+- genre lists (334 entries): 1 artists sorted, 0 added
+- 10 credits settled between sources: 2026winterwithus:christmasrecipe: hui -> hui-pentagon; thepresent: yeojin -> yeojin-loossemble; ddddigitaldetoxdisco: maya -> maya-xg; saturnsavenue: swan -> swan-angels; deepwhite: jin-young -> jinyoung-b1a4; arch//pe365: h-pe-princess-jp -> hiipe-princess; winterpropose: seowon -> seowon-2; mychristmasthecarol: yeojin -> yeojin-loossemble; verygood: h-pe-princess-jp -> hiipe-princess; 겨울의고백: seowon -> seowon-2
+- 6 releases listed twice with other credits: 2026 Winter With US : Christmas Recipe, Renegade, See You, Santa Baby, ORIGAMI, Dream Drip
+- 469 releases listed by MusicBrainz only
 
 ## Date conflicts (needs review)
 
@@ -45,11 +44,6 @@
 
 ## New artists (flags guessed unless from kprofiles; curate if wrong)
 
+- Nonamed (nonamed): KR
+- Ji Junho/fr (ji-junho-fr): FR, KR
 - QATUN (qatun): MN
-- 0sen (0sen): KR
-- Kim Oki (kim-oki): KR
-- krnb (krnb): KR
-- nuni (nuni): KR
-- HADA (hada): KR
-- Dowhaji (dowhaji): KR
-- 900 (900): KR

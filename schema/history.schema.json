@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "PastRelease": {
+      "description": "A release that is too old for ``releases.json``.",
+      "properties": {
+        "id": {
+          "pattern": "^rel_[0-9a-f]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "artist_ids": {
+          "items": {
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Artist Ids",
+          "type": "array"
+        },
+        "title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Title"
+        },
+        "types": {
+          "items": {
+            "$ref": "#/$defs/ReleaseType"
+          },
+          "minItems": 1,
+          "title": "Types",
+          "type": "array"
+        },
+        "date": {
+          "format": "date",
+          "title": "Date",
+          "type": "string"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "const": "musicbrainz",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Set when it never was in the feed but comes from there",
+          "title": "Source"
+        }
+      },
+      "required": [
+        "id",
+        "artist_ids",
+        "types",
+        "date"
+      ],
+      "title": "PastRelease",
+      "type": "object"
+    },
+    "ReleaseType": {
+      "description": "Release categories the user can pick in Settings. A release can have several.",
+      "enum": [
+        "comeback",
+        "debut",
+        "pre_release",
+        "repackage",
+        "re_debut",
+        "japanese_release",
+        "english_release",
+        "chinese_release",
+        "ost",
+        "collab",
+        "feature",
+        "special_single",
+        "digital_single",
+        "single",
+        "album",
+        "ep",
+        "remix",
+        "alt_version",
+        "mv_only",
+        "teaser",
+        "member_solo"
+      ],
+      "title": "ReleaseType",
+      "type": "string"
+    }
+  },
+  "description": "Top level of ``history.json``: what left ``releases.json``, oldest first.",
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "releases": {
+      "items": {
+        "$ref": "#/$defs/PastRelease"
+      },
+      "title": "Releases",
+      "type": "array"
+    }
+  },
+  "required": [
+    "generated_at",
+    "releases"
+  ],
+  "title": "ReleaseHistory",
+  "type": "object"
+}

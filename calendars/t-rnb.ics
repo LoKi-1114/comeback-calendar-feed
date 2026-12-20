@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Comeback Calendar//Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Comeback Calendar: Thai R&B
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rel_8c4cb39f9c3a@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261117T110100Z
+DTEND:20261117T110200Z
+SUMMARY:🇹🇭 Thaiboy Digital "typeshi_ouioui" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 +07 (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/11ed045e-8ea6-492a-a19a-9d5a30be1155
+END:VEVENT
+END:VCALENDAR

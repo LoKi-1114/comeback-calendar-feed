@@ -1,0 +1,298 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Comeback Calendar//Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Comeback Calendar: C-pop
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rel_4a163040fada@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261022T100100Z
+DTEND:20261022T100200Z
+SUMMARY:🇨🇳 Diamond Zhang "我护我 (《尚公主》影视剧暮晚
+ 摇人物主题曲)" Release
+DESCRIPTION:Type: ost\, single\nRelease time: 18:00 CST (estimated\, no off
+ icial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-
+ group/48e2996f-3bdf-4bb1-b37a-2bea2b347c58
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_4b602884e642@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261029T100100Z
+DTEND:20261029T100200Z
+SUMMARY:🇨🇳 MoMo Wu "颠OFF-KILTER" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 CST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/b65f0e0b-645b-4912-8afb-3d8176485b29
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_b0532b3f3977@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261030T100100Z
+DTEND:20261030T100200Z
+SUMMARY:🇹🇼 W2 "FEELS LIKE" Release
+DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 CST (estimated\, no of
+ ficial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release
+ -group/26d906c2-1ce1-4ffa-b320-551a510e9a81
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_f3e8212d5b1e@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261030T100100Z
+DTEND:20261030T100200Z
+SUMMARY:🇨🇳 Jane Zhang "心湖" Release
+DESCRIPTION:Type: ost\, single\nRelease time: 18:00 CST (estimated\, no off
+ icial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-
+ group/f3b780c0-a22e-4718-958d-794b9fed16a2
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_f4595f4fb989@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261031T100100Z
+DTEND:20261031T100200Z
+SUMMARY:🇭🇰 Serrini "小心女星" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 HKT (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/7467fa83-037f-4d11-9c3e-be6c1289b353
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_e588acbc07ea@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261101T090100Z
+DTEND:20261101T090200Z
+SUMMARY:🇨🇳🇰🇷 WinWin "Back At One" Debut
+DESCRIPTION:Type: debut\nRelease time: 18:00 KST (estimated\, no official t
+ ime yet)\nSources:\n- kprofiles: https://kprofiles.com/november-2026-kpop-
+ comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_183e5493fdc0@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261103T100100Z
+DTEND:20261103T100200Z
+SUMMARY:🇹🇼 Joanna Wang "微醺的愛 (影集《微醺大飯店1980s
+ 》插曲)" Release
+DESCRIPTION:Type: ost\, single\nRelease time: 18:00 CST (estimated\, no off
+ icial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-
+ group/4846ca24-5b82-4d66-8d66-4d60ec9bc578
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_6002151b5546@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261103T100100Z
+DTEND:20261103T100200Z
+SUMMARY:🇭🇰 Zpecial "My Bad" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 HKT (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/b02fc494-d43e-4450-a767-72dce25284b0
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_74914cd043a7@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261103T100100Z
+DTEND:20261103T100200Z
+SUMMARY:🇨🇳 Silence Wang "联名2" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 CST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/296fc7b1-e8d6-4fd7-9d0b-56a24cf3e641
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_c930eae9a214@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261109T090100Z
+DTEND:20261109T090200Z
+SUMMARY:🇨🇳🇰🇷 A2O SOUL "SUPERSTAR" Debut
+DESCRIPTION:Type: pre release\, debut\, ep\nRelease time: 18:00 KST\nSource
+ s:\n- kpopcomebacks: https://www.kpopcomebacks.com/calendar/2026/11/\n- kp
+ opwiki: https://kpop.fandom.com/wiki/Superstar_(A2O_SOUL_EP)\n- kprofiles:
+  https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_94d4da7efa49@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261109T100100Z
+DTEND:20261109T100200Z
+SUMMARY:🇭🇰 Jacky Fan "千億個白晝" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 HKT (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/7aa0874a-7ff5-4951-a9fb-d78f0731527e
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_ad29fd844bb0@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261113T090100Z
+DTEND:20261113T090200Z
+SUMMARY:🇭🇰🇰🇷 Swing x Damu "I’m trying to let go of love" Rele
+ ase
+DESCRIPTION:Type: collab\nRelease time: 18:00 KST (estimated\, no official 
+ time yet)\nSources:\n- kprofiles: https://kprofiles.com/november-2026-kpop
+ -comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_3a83ff207c8e@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261118T100100Z
+DTEND:20261118T100200Z
+SUMMARY:🇭🇰 Maudie "Hear the Fire" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 HKT (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/ab3b981d-c06c-4714-ab8c-46546efb0f7f
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_8e8515caf83c@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261120T100100Z
+DTEND:20261120T100200Z
+SUMMARY:🇨🇳 Sun Nan "昔我" Release
+DESCRIPTION:Type: ost\, single\nRelease time: 18:00 CST (estimated\, no off
+ icial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-
+ group/d4253546-6868-44b2-bfad-727aaafb48fd
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_b4da8a8ddcc6@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261126T100100Z
+DTEND:20261126T100200Z
+SUMMARY:🇨🇳 YUTING "Vibration" Release
+DESCRIPTION:Type: comeback\nRelease time: 18:00 CST (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/november-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_71de9e5ef176@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261127T100100Z
+DTEND:20261127T100200Z
+SUMMARY:🇭🇰 RubberBand "KOMOREBI" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 HKT (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/53371482-74d4-4b30-b26c-d779c976d885
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_4fa008b6ee1c@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261201T090100Z
+DTEND:20261201T090200Z
+SUMMARY:🇭🇰🇰🇷 Swing x Lee Seo Han "From Christmas to Christmas" 
+ Release
+DESCRIPTION:Type: collab\nRelease time: 18:00 KST (estimated\, no official 
+ time yet)\nSources:\n- kprofiles: https://kprofiles.com/december-2026-kpop
+ -comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_98e07ae67598@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261201T100100Z
+DTEND:20261201T100200Z
+SUMMARY:🇭🇰 MC 張天賦 "E=MCz" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 HKT (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/3f526e87-3790-49f2-be54-0d44d66e9662
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_e488ec700de9@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261201T100100Z
+DTEND:20261201T100200Z
+SUMMARY:🇭🇰 Andy Lau "About Life" Release
+DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 HKT (estimated\, no of
+ ficial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release
+ -group/6df1f35c-9bb7-4e39-8544-569211959a6b
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_eb6c801d4e26@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261201T100100Z
+DTEND:20261201T100200Z
+SUMMARY:🇨🇳 Zhou Shen "生如歌" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 CST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/8fb93204-b415-47f5-969a-0933ddb6e64b
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_691801c33939@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261202T090100Z
+DTEND:20261202T090200Z
+SUMMARY:🇭🇰🇰🇷 JUDE "난 요즘 어떻게 사는 걸까" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 KST (estimated\, n
+ o official time yet)\nSources:\n- kpopcomebacks: https://www.kpopcomebacks
+ .com/calendar/2026/12/\n- kprofiles: https://kprofiles.com/december-2026-k
+ pop-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_d31b6a37f01f@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261203T090100Z
+DTEND:20261203T090200Z
+SUMMARY:🇰🇷 Oli "I hope you’ll be happy." Release
+DESCRIPTION:Type: comeback\nRelease time: 18:00 KST (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/december-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_4ef27ac2e208@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261204T100100Z
+DTEND:20261204T100200Z
+SUMMARY:🇹🇼 LaLa Hsu "聲音的隱喻" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 CST (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/61a24ac7-2e69-4d59-b323-9a875a665cdb
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_0de6612a95e3@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261206T100100Z
+DTEND:20261206T100200Z
+SUMMARY:🇨🇳 Ronghao Li "我不难过" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 CST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/eb5e6735-5bbc-4f75-b07e-7a7ff656ffce
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_792cebb747c0@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261210T100100Z
+DTEND:20261210T100200Z
+SUMMARY:🇭🇰 Leslie Cheung "Multiverse of Universal Music 30th Annivers
+ ary: 張國榮" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 HKT (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/9be15c26-945f-49c1-933a-027836a78f5b
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_5899c6bb2739@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261211T090100Z
+DTEND:20261211T090200Z
+SUMMARY:🇨🇳🇰🇷 A2O MAY "BAD HABITS TONITE (Korean Ver.)" Release
+DESCRIPTION:Type: comeback\, digital single\, alt version\nRelease time: 18
+ :00 KST (estimated\, no official time yet)\nSources:\n- kpopcomebacks: htt
+ ps://www.kpopcomebacks.com/calendar/2026/12/\n- kpopwiki: https://kpop.fan
+ dom.com/wiki/Bad_Habits_Tonite_(Korean_Ver.)\n- kprofiles: https://kprofil
+ es.com/december-2026-kpop-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_412dd2ea9202@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261215T100100Z
+DTEND:20261215T100200Z
+SUMMARY:🇭🇰 Faye Wong "是名王菲" Release
+DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 HKT (estimated\, no of
+ ficial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release
+ -group/3f64e7ee-6c22-49dc-ad8f-444cf0f860a5
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_64e54a7d4416@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261218T100100Z
+DTEND:20261218T100200Z
+SUMMARY:🇨🇳 Chrisen Yang "Chasin" Debut
+DESCRIPTION:Type: debut\nRelease time: 18:00 CST (estimated\, no official t
+ ime yet)\nSources:\n- kprofiles: https://kprofiles.com/december-2026-kpop-
+ comebacks-debuts-releases/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Concert": {
+      "description": "An upcoming concert or festival from MusicBrainz.",
+      "properties": {
+        "id": {
+          "description": "musicbrainz.org/event/<id>",
+          "pattern": "^[0-9a-f-]{36}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "artist_ids": {
+          "items": {
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Artist Ids",
+          "type": "array"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "date": {
+          "format": "date",
+          "title": "Date",
+          "type": "string"
+        },
+        "end_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Only when it lasts several days",
+          "title": "End Date"
+        },
+        "start_time": {
+          "anyOf": [
+            {
+              "format": "time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Local time of the venue",
+          "title": "Start Time"
+        },
+        "venue": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Venue"
+        },
+        "city": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "City"
+        }
+      },
+      "required": [
+        "id",
+        "artist_ids",
+        "name",
+        "date"
+      ],
+      "title": "Concert",
+      "type": "object"
+    }
+  },
+  "description": "Top level of ``concerts.json``, soonest first. Made once a week, so it can hold some\nthat are over by now.",
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "concerts": {
+      "items": {
+        "$ref": "#/$defs/Concert"
+      },
+      "title": "Concerts",
+      "type": "array"
+    }
+  },
+  "required": [
+    "generated_at",
+    "concerts"
+  ],
+  "title": "ConcertList",
+  "type": "object"
+}

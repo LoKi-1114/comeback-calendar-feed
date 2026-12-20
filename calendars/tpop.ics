@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Comeback Calendar//Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Comeback Calendar: T-pop
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rel_916770bd4b62@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261029T110100Z
+DTEND:20261029T110200Z
+SUMMARY:🇹🇭 TACE "Tippy" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 +07 (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/34070c89-6726-4880-be97-9a647db7f834
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_8544307f70ba@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261106T110100Z
+DTEND:20261106T110200Z
+SUMMARY:🇹🇭 CLO’VER "Think about you" Release
+DESCRIPTION:Type: comeback\nRelease time: 18:00 +07 (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/november-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_20cbc4c2e79c@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261110T110100Z
+DTEND:20261110T110200Z
+SUMMARY:🇹🇭 JASP.ER "Please" Release
+DESCRIPTION:Type: comeback\nRelease time: 18:00 +07 (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/november-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_f7e0905d1523@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261111T090100Z
+DTEND:20261111T090200Z
+SUMMARY:🇹🇭 Dept "Stupid Song (feat. Oh Yun)" Release
+DESCRIPTION:Type: comeback\nRelease time: 18:00 KST (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/november-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_8c4cb39f9c3a@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261117T110100Z
+DTEND:20261117T110200Z
+SUMMARY:🇹🇭 Thaiboy Digital "typeshi_ouioui" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 +07 (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/11ed045e-8ea6-492a-a19a-9d5a30be1155
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_34aeb94fd598@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261118T090100Z
+DTEND:20261118T090200Z
+SUMMARY:🇹🇭🇰🇷 LISA (BLACKPINK) "Leave With Me" Release
+DESCRIPTION:Type: comeback\, digital single\, english release\nRelease time
+ : 18:00 KST (estimated\, no official time yet)\nSources:\n- kpopcomebacks:
+  https://www.kpopcomebacks.com/calendar/2026/11/\n- kpopwiki: https://kpop
+ .fandom.com/wiki/Leave_With_Me
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_1ad7780135a0@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261121T110100Z
+DTEND:20261121T110200Z
+SUMMARY:🇹🇭 Candy Pop! "My Dream" Debut
+DESCRIPTION:Type: debut\nRelease time: 18:00 +07 (estimated\, no official t
+ ime yet)\nSources:\n- kprofiles: https://kprofiles.com/november-2026-kpop-
+ comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_70fae84c0e0f@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261124T110100Z
+DTEND:20261124T110200Z
+SUMMARY:🇹🇭 butterfliiii "HeartQuake (สั่นสั่น)" Relea
+ se
+DESCRIPTION:Type: comeback\nRelease time: 18:00 +07 (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/november-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_b7caac81ff9d@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261125T090100Z
+DTEND:20261125T090200Z
+SUMMARY:🇹🇭 Dept "Earrings (feat. Oh Yun)" Release
+DESCRIPTION:Type: comeback\nRelease time: 18:00 KST (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/november-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_d36138d68ee9@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261125T110100Z
+DTEND:20261125T110200Z
+SUMMARY:🇹🇭 VIIS "Hush" Release
+DESCRIPTION:Type: comeback\nRelease time: 18:00 +07 (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/november-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_ebc33d590ce9@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261202T110100Z
+DTEND:20261202T110200Z
+SUMMARY:🇹🇭 PERSES "SMOOSH" Release
+DESCRIPTION:Type: comeback\nRelease time: 18:00 +07 (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/december-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_1c4aa65831f2@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261203T090100Z
+DTEND:20261203T090200Z
+SUMMARY:🇹🇭🇰🇷 LISA (BLACKPINK) "Christmas Came Early" Release
+DESCRIPTION:Type: comeback\, digital single\, english release\nRelease time
+ : 18:00 KST (estimated\, no official time yet)\nSources:\n- kpopcomebacks:
+  https://www.kpopcomebacks.com/calendar/2026/12/\n- kpopwiki: https://kpop
+ .fandom.com/wiki/Christmas_Came_Early\n- kprofiles: https://kprofiles.com/
+ december-2026-kpop-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_1c20e1e9c791@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261209T090100Z
+DTEND:20261209T090200Z
+SUMMARY:🇹🇭 Dept "Defense Mechanism (feat. Oh Yun)" Release
+DESCRIPTION:Type: comeback\nRelease time: 18:00 KST (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/december-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_1b3d384e1605@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261209T110100Z
+DTEND:20261209T110200Z
+SUMMARY:🇹🇭 PROXIE "เพื่อนผมเป็นหมอ (he 
+ a doc)" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 +07 (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/2ca8cb8e-1784-47e2-8b23-6ff4b38b97ca
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_f6d9be269bb0@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261210T090100Z
+DTEND:20261210T090200Z
+SUMMARY:🇹🇭🇰🇷 Dept x entoy "Christmas All Day (feat. by me)" Rel
+ ease
+DESCRIPTION:Type: collab\nRelease time: 18:00 KST (estimated\, no official 
+ time yet)\nSources:\n- kprofiles: https://kprofiles.com/december-2026-kpop
+ -comebacks-debuts-releases/
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_ce6fce974b2a@comebackcalendar
+DTSTAMP:20261220T213129Z
+DTSTART:20261215T110100Z
+DTEND:20261215T110200Z
+SUMMARY:🇹🇭 JASP.ER "Yes Sir" Release
+DESCRIPTION:Type: comeback\nRelease time: 18:00 +07 (estimated\, no officia
+ l time yet)\nSources:\n- kprofiles: https://kprofiles.com/december-2026-kp
+ op-comebacks-debuts-releases/
+END:VEVENT
+END:VCALENDAR
