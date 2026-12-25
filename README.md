@@ -2,6 +2,10 @@
 
 Weekly, machine-readable schedule of upcoming K-pop, J-pop, C-pop, T-pop and P-pop releases ("comebacks"), used by the Comeback Calendar apps.
 
+**Comeback Calendar** is an Android app: follow your favourite Asian-pop artists, see their upcoming releases and put them on your own calendar. It has no ads and no tracking. If you sign in with Google, it saves your artists and settings in your own Google Drive, in a folder only the app can open. See the [privacy policy](PRIVACY.md).
+
+## The files
+
 | File | What it is |
 |---|---|
 | [`releases.json`](releases.json) | Upcoming, TBA and recent releases: artist IDs, title, date, time and timezone, release types, flags, sources |
