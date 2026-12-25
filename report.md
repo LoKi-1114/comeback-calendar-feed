@@ -1,6 +1,6 @@
-# Feed build 2026-12-25 10:07 UTC
+# Feed build 2026-12-25 10:23 UTC
 
-- releases: 1990
+- releases: 1992
 - scheduled: 68
 - tba: 60
 - artists: 21693
@@ -11,7 +11,7 @@
 
 - kpopcomebacks: 3 pages, 231 entries
 - kpopwiki: 13 pages, 113 entries
-- kprofiles: 1 pages, 748 entries
+- kprofiles: 0 pages, 0 entries
 - wikipedia: 3 pages, 73 entries
 
 ## Notes
@@ -21,9 +21,13 @@
 - kpop.fandom.com: live robots.txt unreadable; using copy verified 2026-11-27
 - wikipedia: 48 entries of artists we don't have
 - genre lists (334 entries): 1 artists sorted, 0 added
-- 11 credits settled between sources: 2026winterwithus:christmasrecipe: hui -> hui-pentagon; thepresent: yeojin -> yeojin-loossemble; ddddigitaldetoxdisco: maya -> maya-xg; saturnsavenue: swan -> swan-angels; deepwhite: jin-young -> jinyoung-b1a4; arch//pe365: h-pe-princess-jp -> hiipe-princess; dejavu: nayoung -> lee-nayoung; winterpropose: seowon -> seowon-2; mychristmasthecarol: yeojin -> yeojin-loossemble; verygood: h-pe-princess-jp -> hiipe-princess; 겨울의고백: seowon -> seowon-2
+- 6 credits settled between sources: 2026winterwithus:christmasrecipe: hui -> hui-pentagon; thepresent: yeojin -> yeojin-loossemble; saturnsavenue: swan -> swan-angels; deepwhite: jin-young -> jinyoung-b1a4; arch//pe365: h-pe-princess-jp -> hiipe-princess; dejavu: nayoung -> lee-nayoung
 - 2 releases listed twice with other credits: 2026 Winter With US : Christmas Recipe, Renegade
 - 409 releases listed by MusicBrainz only
+
+## Stopped sources (robots.txt or bot protection)
+
+- kprofiles: https://kprofiles.com/december-2026-kpop-comebacks-debuts-releases/
 
 ## Date conflicts (needs review)
 
