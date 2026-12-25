@@ -1,4 +1,4 @@
-# Feed build 2026-12-25 10:00 UTC
+# Feed build 2026-12-25 10:07 UTC
 
 - releases: 1990
 - scheduled: 68
@@ -16,7 +16,7 @@
 
 ## Notes
 
-- kpopwiki weekly artist check: 9134 listed, 7 new (3 with a debut date), 1 namesakes left
+- kpopwiki new artist check: 9134 listed, 0 new (0 with a debut date), 1 namesakes left
 - musicbrainz: 19145 releases of our artists in the dump
 - kpop.fandom.com: live robots.txt unreadable; using copy verified 2026-11-27
 - wikipedia: 48 entries of artists we don't have
@@ -42,74 +42,3 @@
 - The Debut: Dream Academy (the-debut-dream-academy): US
 - Λucifer (ucifer): JP
 - XO‐IQ (xoiq): CA
-
-## New artists (flags guessed unless from kprofiles; curate if wrong)
-
-- Mario& (mario-and): KR
-- Eunjoo (eunjoo): KR
-- Eye To Eye (eye-to-eye): KR
-- Hazel (hazel): KR
-- T.N.B (t-n-b): KR
-- KIRS (kirs): US, KR
-- Onion'z (onionz): KR
-- DASUTT (dasutt): KR
-- Chu Seo Jun (chu-seo-jun): KR
-- earibari (earibari): KR
-- SuaKim (suakim): KR
-- OuiOui (ouioui): KR
-- SEER (seer): KR
-- YOONYOUNG (yoonyoung): KR
-- Lee Heemoon (lee-heemoon): KR
-- GOMOOL (gomool): KR
-- Band Nah (band-nah): KR
-- Gwyn Dorado (gwyn-dorado): KR
-- PULL UP 22 (pull-up-22): KR
-- LEY (ley-2): KR
-- the orchard (the-orchard): KR
-- ALEPH (aleph): KR
-- BandKirin (bandkirin): KR
-- DJ KNDRX (dj-kndrx): KR
-- Lil Jaewoo (lil-jaewoo): KR
-- ASH DA HERO (ash-da-hero): JP
-- Cadenza (cadenza): KR
-- Ian Jeffrey Thomas (ian-jeffrey-thomas): KR
-- gridway (gridway): KR
-- hemming (hemming): KR
-- ROGYEOM (rogyeom): KR
-- 234 (234): KR
-- Cheol-kyu Lee (cheol-kyu-lee): KR
-- Omyo (omyo): KR
-- Parkbongsoon (parkbongsoon): KR
-- Jeon Sang Keun (jeon-sang-keun): KR
-- Sin Ye Young (sin-ye-young): KR
-- eldon (eldon): KR
-- Voyvan (voyvan): KR
-- Onyu (onyu): KR
-- The FunCity (the-funcity): KR
-- SANJOH (sanjoh): KR
-- LEE BUM JUN (lee-bum-jun): KR
-- n@di (n-di): KR
-- Lovelybut (lovelybut): KR
-- lyli. (lyli): KR
-- WZN (wzn): KR
-- Choco (choco): KR
-- Liam Black (liam-black): KR
-- Skelly (skelly): KR
-- NIBUY (nibuy): KR
-- iME (ime): KR
-- USEDBOY (usedboy): KR
-- ycs (ycs): KR
-- sn7 (sn7): KR
-- BAK CHANG GEUN (bak-chang-geun): KR
-- Yoon Siwon (yoon-siwon): KR
-- Hanul Lee (hanul-lee): KR
-- Choi Yoon Young (choi-yoon-young): KR
-- YuEsul (yuesul): KR
-- pshine (pshine): KR
-- kursor (kursor): KR
-- A-1000 (a-1000): KR
-- Kim JeongHyun (kim-jeonghyun): KR
-- sangha (sangha): KR
-- Hakana (hakana): KR
-- Soomile (soomile): KR
-- WOLF HOWL HARMONY from EXILE TRIBE (wolf-howl-harmony-from-exile-tribe): KR
