@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:rel_f3e8212d5b1e@comebackcalendar
-DTSTAMP:20261222T004016Z
+DTSTAMP:20261225T100007Z
 DTSTART:20261030T100100Z
 DTEND:20261030T100200Z
 SUMMARY:🇨🇳 Jane Zhang "心湖" Release
@@ -18,7 +18,7 @@ DESCRIPTION:Type: ost\, single\nRelease time: 18:00 CST (estimated\, no off
 END:VEVENT
 BEGIN:VEVENT
 UID:rel_74914cd043a7@comebackcalendar
-DTSTAMP:20261222T004016Z
+DTSTAMP:20261225T100007Z
 DTSTART:20261103T100100Z
 DTEND:20261103T100200Z
 SUMMARY:🇨🇳 Silence Wang "联名2" Release
@@ -28,7 +28,7 @@ DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 CST (estimated\, no
 END:VEVENT
 BEGIN:VEVENT
 UID:rel_015a84476bf0@comebackcalendar
-DTSTAMP:20261222T004016Z
+DTSTAMP:20261225T100007Z
 DTSTART:20261112T100100Z
 DTEND:20261112T100200Z
 SUMMARY:🇨🇳 HOYO-MiX "Gambit" Release
@@ -38,7 +38,7 @@ DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 CST (estimated\, n
 END:VEVENT
 BEGIN:VEVENT
 UID:rel_d9702ac3ed80@comebackcalendar
-DTSTAMP:20261222T004016Z
+DTSTAMP:20261225T100007Z
 DTSTART:20261112T100100Z
 DTEND:20261112T100200Z
 SUMMARY:🇨🇳 HOYO-MiX "Honkai: Star Rail - Let There Be Laughter\, Part
@@ -49,7 +49,7 @@ DESCRIPTION:Type: ost\, album\nRelease time: 18:00 CST (estimated\, no offi
 END:VEVENT
 BEGIN:VEVENT
 UID:rel_7bdb9c05f173@comebackcalendar
-DTSTAMP:20261222T004016Z
+DTSTAMP:20261225T100007Z
 DTSTART:20261129T100100Z
 DTEND:20261129T100200Z
 SUMMARY:🇨🇳 HOYO-MiX "Triple Threat" Release
@@ -59,7 +59,7 @@ DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 CST (estimated\, n
 END:VEVENT
 BEGIN:VEVENT
 UID:rel_eb6c801d4e26@comebackcalendar
-DTSTAMP:20261222T004016Z
+DTSTAMP:20261225T100007Z
 DTSTART:20261201T100100Z
 DTEND:20261201T100200Z
 SUMMARY:🇨🇳 Zhou Shen "生如歌" Release
@@ -69,7 +69,7 @@ DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 CST (estimated\, n
 END:VEVENT
 BEGIN:VEVENT
 UID:rel_620fae77f84f@comebackcalendar
-DTSTAMP:20261222T004016Z
+DTSTAMP:20261225T100007Z
 DTSTART:20261204T100100Z
 DTEND:20261204T100200Z
 SUMMARY:🇨🇳 HOYO-MiX "星布谷地 - 居谷地，见繁星：PV原声
@@ -77,5 +77,16 @@ SUMMARY:🇨🇳 HOYO-MiX "星布谷地 - 居谷地，见繁星：PV原声
 DESCRIPTION:Type: ost\, album\nRelease time: 18:00 CST (estimated\, no offi
  cial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-g
  roup/a3f1ae10-642c-4875-bd13-f8233a877b34
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_dd20218b5c81@comebackcalendar
+DTSTAMP:20261225T100007Z
+DTSTART:20261219T100100Z
+DTEND:20261219T100200Z
+SUMMARY:🇨🇳 HOYO-MiX "Petit Planet - A Day: Time-of-Day Soundtrack" Re
+ lease
+DESCRIPTION:Type: ost\, album\nRelease time: 18:00 CST (estimated\, no offi
+ cial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release-g
+ roup/862e2ca5-4db2-4112-ae04-e37277ec6192
 END:VEVENT
 END:VCALENDAR

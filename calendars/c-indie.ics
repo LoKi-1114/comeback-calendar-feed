@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:rel_b0532b3f3977@comebackcalendar
-DTSTAMP:20261220T213129Z
+DTSTAMP:20261225T100007Z
 DTSTART:20261030T100100Z
 DTEND:20261030T100200Z
 SUMMARY:🇹🇼 W2 "FEELS LIKE" Release
@@ -18,7 +18,7 @@ DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 CST (estimated\, no of
 END:VEVENT
 BEGIN:VEVENT
 UID:rel_951aa6841f00@comebackcalendar
-DTSTAMP:20261220T213129Z
+DTSTAMP:20261225T100007Z
 DTSTART:20261103T100100Z
 DTEND:20261103T100200Z
 SUMMARY:🇹🇼 Tizzy Bac "You'll See_XX" Release
@@ -27,18 +27,28 @@ DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 CST (estimated\, n
  ease-group/0cb4d89a-3808-4a13-bdc9-bf1b292b8493
 END:VEVENT
 BEGIN:VEVENT
+UID:rel_a737c06afaff@comebackcalendar
+DTSTAMP:20261225T100007Z
+DTSTART:20261116T100100Z
+DTEND:20261116T100200Z
+SUMMARY:🇭🇰 陳子詠 "カラオケの王" Release
+DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 HKT (estimated\, no of
+ ficial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release
+ -group/8544e225-1214-408d-8add-787d60dab8eb
+END:VEVENT
+BEGIN:VEVENT
 UID:rel_3a83ff207c8e@comebackcalendar
-DTSTAMP:20261220T213129Z
+DTSTAMP:20261225T100007Z
 DTSTART:20261118T100100Z
 DTEND:20261118T100200Z
-SUMMARY:🇭🇰 Maudie "Hear the Fire" Release
+SUMMARY:🇭🇰 Maudie "聽火" Release
 DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 HKT (estimated\, n
  o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
  ease-group/ab3b981d-c06c-4714-ab8c-46546efb0f7f
 END:VEVENT
 BEGIN:VEVENT
 UID:rel_25f2f940bdf5@comebackcalendar
-DTSTAMP:20261220T213129Z
+DTSTAMP:20261225T100007Z
 DTSTART:20261119T100100Z
 DTEND:20261119T100200Z
 SUMMARY:🇹🇼 Amazing Show "等無" Release
@@ -47,8 +57,58 @@ DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 CST (estimated\, no of
  -group/b516e3d8-6719-4e32-b78c-ffd392c1e83d
 END:VEVENT
 BEGIN:VEVENT
+UID:rel_912e3ce9f148@comebackcalendar
+DTSTAMP:20261225T100007Z
+DTSTART:20261119T100100Z
+DTEND:20261119T100200Z
+SUMMARY:🇭🇰 Maudie "白色夢魘" Release
+DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 HKT (estimated\, no of
+ ficial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release
+ -group/39c8085d-82b6-449d-af5f-bbc20e2232b4
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_7b0c46d62ba2@comebackcalendar
+DTSTAMP:20261225T100007Z
+DTSTART:20261122T100100Z
+DTEND:20261122T100200Z
+SUMMARY:🇭🇰 Maudie "小樓昨夜又春雨" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 HKT (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/fec883d6-67bb-4892-b56b-a430042eb6ad
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_f78217b2ee57@comebackcalendar
+DTSTAMP:20261225T100007Z
+DTSTART:20261127T100100Z
+DTEND:20261127T100200Z
+SUMMARY:🇭🇰 Maudie "放課後的彗星騎士" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 HKT (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/141e8c0f-392f-433e-bb92-03abfdb041cb
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_9c529138b616@comebackcalendar
+DTSTAMP:20261225T100007Z
+DTSTART:20261206T100100Z
+DTEND:20261206T100200Z
+SUMMARY:🇭🇰 Maudie "浪道·渡江引" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 HKT (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/6a9cc03d-12db-49d5-82b8-b101e483b4a1
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_6d25c9148f43@comebackcalendar
+DTSTAMP:20261225T100007Z
+DTSTART:20261208T100100Z
+DTEND:20261208T100200Z
+SUMMARY:🇭🇰 Maudie "MANTISITNAM" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 HKT (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/3c53dcb0-749a-44c9-97c8-16ebf8d9be98
+END:VEVENT
+BEGIN:VEVENT
 UID:rel_2f4db465b3a9@comebackcalendar
-DTSTAMP:20261220T213129Z
+DTSTAMP:20261225T100007Z
 DTSTART:20261212T100100Z
 DTEND:20261212T100200Z
 SUMMARY:🇹🇼 Fire EX. "你也是夢想家" Release
@@ -58,12 +118,32 @@ DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 CST (estimated\, no
 END:VEVENT
 BEGIN:VEVENT
 UID:rel_412dd2ea9202@comebackcalendar
-DTSTAMP:20261220T213129Z
+DTSTAMP:20261225T100007Z
 DTSTART:20261215T100100Z
 DTEND:20261215T100200Z
 SUMMARY:🇭🇰 Faye Wong "是名王菲" Release
 DESCRIPTION:Type: comeback\, ep\nRelease time: 18:00 HKT (estimated\, no of
  ficial time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/release
  -group/3f64e7ee-6c22-49dc-ad8f-444cf0f860a5
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_ad2851bcce81@comebackcalendar
+DTSTAMP:20261225T100007Z
+DTSTART:20261216T100100Z
+DTEND:20261216T100200Z
+SUMMARY:🇭🇰 陳子詠 "I Only Wanna Spend Christmas with You" Release
+DESCRIPTION:Type: comeback\, album\nRelease time: 18:00 HKT (estimated\, no
+  official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rele
+ ase-group/e568e3c4-b581-4651-811c-b1a05554a619
+END:VEVENT
+BEGIN:VEVENT
+UID:rel_b50243d93f64@comebackcalendar
+DTSTAMP:20261225T100007Z
+DTSTART:20261219T100100Z
+DTEND:20261219T100200Z
+SUMMARY:🇨🇳 Yu‐Peng Chen "破晓" Release
+DESCRIPTION:Type: comeback\, single\nRelease time: 18:00 CST (estimated\, n
+ o official time yet)\nSources:\n- musicbrainz: https://musicbrainz.org/rel
+ ease-group/575f2597-e594-4e72-97cf-bd6723c8b363
 END:VEVENT
 END:VCALENDAR
