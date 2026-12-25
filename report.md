@@ -1,23 +1,20 @@
-# Feed build 2026-12-25 15:33 UTC
+# Feed build 2026-12-25 22:58 UTC
 
-- releases: 1989
-- scheduled: 68
+- releases: 1990
+- scheduled: 69
 - tba: 60
 - artists: 21708
 - archived: 18058
-- concerts: 92
 
 ## Sources
 
 - kpopcomebacks: 3 pages, 231 entries
-- kpopwiki: 13 pages, 113 entries
+- kpopwiki: 13 pages, 114 entries
 - kprofiles: 1 pages, 748 entries
 - wikipedia: 3 pages, 73 entries
 
 ## Notes
 
-- kpopwiki new artist check: 9136 listed, 1 new (1 with a debut date), 1 namesakes left
-- musicbrainz: 19159 releases of our artists in the dump
 - kpop.fandom.com: live robots.txt unreadable; using copy verified 2026-11-27
 - wikipedia: 48 entries of artists we don't have
 - genre lists (390 entries): 1 artists sorted, 0 added
@@ -43,7 +40,3 @@
 - The Debut: Dream Academy (the-debut-dream-academy): US
 - Λucifer (ucifer): JP
 - XO‐IQ (xoiq): CA
-
-## New artists (flags guessed unless from kprofiles; curate if wrong)
-
-- VanHaJa (vanhaja): KR
