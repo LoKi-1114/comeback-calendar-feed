@@ -1,10 +1,10 @@
-# Feed build 2026-12-25 10:55 UTC
+# Feed build 2026-12-25 11:18 UTC
 
-- releases: 1990
+- releases: 1991
 - scheduled: 68
 - tba: 60
-- artists: 21735
-- archived: 18045
+- artists: 21751
+- archived: 18055
 - concerts: 92
 
 ## Sources
@@ -17,13 +17,13 @@
 ## Notes
 
 - kpopwiki new artist check: 9134 listed, 0 new (0 with a debut date), 1 namesakes left
-- musicbrainz: 19145 releases of our artists in the dump
+- musicbrainz: 19156 releases of our artists in the dump
 - kpop.fandom.com: live robots.txt unreadable; using copy verified 2026-11-27
 - wikipedia: 48 entries of artists we don't have
-- genre lists (376 entries): 1 artists sorted, 42 added
+- genre lists (390 entries): 3 artists sorted, 13 added
 - 11 credits settled between sources: 2026winterwithus:christmasrecipe: hui -> hui-pentagon; thepresent: yeojin -> yeojin-loossemble; ddddigitaldetoxdisco: maya -> maya-xg; saturnsavenue: swan -> swan-angels; deepwhite: jin-young -> jinyoung-b1a4; arch//pe365: h-pe-princess-jp -> hiipe-princess; dejavu: nayoung -> lee-nayoung; winterpropose: seowon -> seowon-2; mychristmasthecarol: yeojin -> yeojin-loossemble; verygood: h-pe-princess-jp -> hiipe-princess; 겨울의고백: seowon -> seowon-2
-- 3 releases listed twice with other credits: 2026 Winter With US : Christmas Recipe, Renegade, Winter Propose
-- 409 releases listed by MusicBrainz only
+- 2 releases listed twice with other credits: 2026 Winter With US : Christmas Recipe, Renegade
+- 410 releases listed by MusicBrainz only
 
 ## Date conflicts (needs review)
 
@@ -46,45 +46,16 @@
 
 ## New artists (flags guessed unless from kprofiles; curate if wrong)
 
-- Ahn Eun-jin (ahn-eun-jin): KR
-- Bo Hyun Ahn (bo-hyun-ahn): KR
-- Ji Chang Wook (ji-chang-wook): KR
-- Kim Soo Hyun (kim-soo-hyun): KR
-- 채수빈 (artist-023ece76): KR
-- Ash-B (ash-b): KR
-- CAMO (camo): KR
-- Coogie (coogie): KR
-- DeVita (devita): KR
-- Dvwn (dvwn): KR
-- lIlBOI (lilboi): KR
-- NO:EL (no-el): KR
-- SINCE (since): KR
-- Summer Soul (summer-soul): KR
-- Wonstein (wonstein): KR
-- ZENE THE ZILLA (zene-the-zilla): KR
-- Cherry Coke (cherry-coke): KR
-- CHIMMI (chimmi): KR
-- Shin Youme (shin-youme): KR
-- Andrew Choi (andrew-choi): KR
-- Danny Chung (danny-chung): US, KR
-- AUDREY NUNA (audrey-nuna): US, KR
-- CHEEZE (cheeze): KR
-- We Are The Night (we-are-the-night): KR
-- TENBLANK (tenblank): JP
-- 楊紫 (artist-5af54849): CN
-- 白鹿 (artist-35c4f434): CN
-- Triple H (triple-h): KR
-- COCONA (cocona): JP
-- CHANGHA (changha): KR
-- EJAE (ejae): US, KR
-- REI AMI (rei-ami): US, KR
-- S8YN (s8yn): KR
-- Seo Gi (seo-gi): KR
-- RUNY (runy): KR
-- Esther Yu (esther-yu): CN
-- Akini Jing (akini-jing): CN
-- XENZU (xenzu): CN
-- 馬伯騫 (artist-2595c3ed): CN
-- PimryPie (pimrypie): TH
-- MABELZ (mabelz): TH
-- Ramengvrl (ramengvrl): ID
+- Lee Da Hee (lee-da-hee): KR
+- OMEGA Ⅲ (omega-iii): KR
+- Elaine Kim (elaine-kim): KR
+- Han Suji (han-suji): KR
+- KimYeji (kimyeji): KR
+- HEO (heo): KR
+- TrophyCat (trophycat): KR
+- Haku. (haku): JP
+- Hurshel (hurshel): TW
+- Dancing Queens On the Road (dancing-queens-on-the-road): KR
+- Gabee (gabee): KR
+- H.I.N.P (h-i-n-p): KR
+- KAIZ (kaiz): VN
