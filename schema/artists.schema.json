@@ -257,6 +257,13 @@
       },
       "title": "Artists",
       "type": "array"
+    },
+    "photos_off": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Photos Off",
+      "type": "array"
     }
   },
   "required": [
