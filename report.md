@@ -1,26 +1,29 @@
-# Feed build 2026-12-25 22:58 UTC
+# Feed build 2026-12-26 05:52 UTC
 
-- releases: 1990
+- releases: 1997
 - scheduled: 69
-- tba: 60
-- artists: 21708
+- tba: 58
+- artists: 21715
 - archived: 18058
+- concerts: 92
 
 ## Sources
 
-- kpopcomebacks: 3 pages, 231 entries
+- kpopcomebacks: 3 pages, 233 entries
 - kpopwiki: 13 pages, 114 entries
-- kprofiles: 1 pages, 748 entries
+- kprofiles: 2 pages, 769 entries
 - wikipedia: 3 pages, 73 entries
 
 ## Notes
 
+- kpopwiki new artist check: 9136 listed, 0 new (0 with a debut date), 1 namesakes left
+- musicbrainz: 19147 releases of our artists in the dump
 - kpop.fandom.com: live robots.txt unreadable; using copy verified 2026-11-27
 - wikipedia: 48 entries of artists we don't have
 - genre lists (390 entries): 1 artists sorted, 0 added
 - 11 credits settled between sources: 2026winterwithus:christmasrecipe: hui -> hui-pentagon; thepresent: yeojin -> yeojin-loossemble; ddddigitaldetoxdisco: maya -> maya-xg; saturnsavenue: swan -> swan-angels; deepwhite: jin-young -> jinyoung-b1a4; arch//pe365: h-pe-princess-jp -> hiipe-princess; dejavu: nayoung -> lee-nayoung; winterpropose: seowon -> seowon-2; mychristmasthecarol: yeojin -> yeojin-loossemble; verygood: h-pe-princess-jp -> hiipe-princess; 겨울의고백: seowon -> seowon-2
 - 2 releases listed twice with other credits: 2026 Winter With US : Christmas Recipe, Renegade
-- 410 releases listed by MusicBrainz only
+- 402 releases listed by MusicBrainz only
 
 ## Date conflicts (needs review)
 
@@ -40,3 +43,13 @@
 - The Debut: Dream Academy (the-debut-dream-academy): US
 - Λucifer (ucifer): JP
 - XO‐IQ (xoiq): CA
+
+## New artists (flags guessed unless from kprofiles; curate if wrong)
+
+- BLSG (blsg): KR
+- Young Zoo (young-zoo): KR
+- add9 (add9): KR
+- MAZI (mazi): KR
+- Lemon City (lemon-city): KR
+- Chigi (chigi): KR
+- UDTT:L (udtt-l): KR
