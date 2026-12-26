@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "ShowWin": {
+      "description": "A first place on one of the weekly Korean music shows.",
+      "properties": {
+        "show": {
+          "description": "The show's name, e.g. Music Bank",
+          "title": "Show",
+          "type": "string"
+        },
+        "date": {
+          "format": "date",
+          "title": "Date",
+          "type": "string"
+        },
+        "artist_ids": {
+          "items": {
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Artist Ids",
+          "type": "array"
+        },
+        "title": {
+          "description": "The song",
+          "title": "Title",
+          "type": "string"
+        },
+        "points": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Each show counts in its own way",
+          "title": "Points"
+        }
+      },
+      "required": [
+        "show",
+        "date",
+        "artist_ids",
+        "title"
+      ],
+      "title": "ShowWin",
+      "type": "object"
+    }
+  },
+  "description": "Top level of ``wins.json``, oldest first; from English Wikipedia's lists of winners.",
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "wins": {
+      "items": {
+        "$ref": "#/$defs/ShowWin"
+      },
+      "title": "Wins",
+      "type": "array"
+    }
+  },
+  "required": [
+    "generated_at",
+    "wins"
+  ],
+  "title": "ShowWinList",
+  "type": "object"
+}

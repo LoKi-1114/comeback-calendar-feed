@@ -110,6 +110,32 @@
           "description": "A person's birthday as MM-DD, never the year. From MusicBrainz, only for artists linked to their own ID there.",
           "title": "Birthday"
         },
+        "company": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "The label or agency they are with now, from the K-pop Wiki infobox",
+          "title": "Company"
+        },
+        "fandom": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "What their fans are called, from the K-pop Wiki infobox",
+          "title": "Fandom"
+        },
         "merged_ids": {
           "description": "IDs of duplicates merged into this artist: whoever followed one of them follows this artist",
           "items": {
