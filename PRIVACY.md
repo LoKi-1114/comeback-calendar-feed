@@ -20,6 +20,9 @@ Only with your permission, and only when you switch on calendar sync. The app re
 ## What the app downloads
 The lists of releases and concerts come from GitHub. Photos and covers come from Wikidata, Wikimedia Commons, the K-pop Wiki (run by Fandom), MusicBrainz and the Cover Art Archive (kept by the Internet Archive). Like any website, these services see your internet address, and which artist, photo or cover is asked for.
 
+## Faces in photos
+So that the round photos don't cut a face off, Google Play services find where the face is, on your phone. They don't find out whose it is, and the photos aren't sent to Google. The first time, this part is downloaded from Google, and Google may receive technical data about its use, such as the phone's model.
+
 ## Song search
 When you search all songs, what you typed and the MusicBrainz IDs of up to 100 artists you follow are sent to MusicBrainz, so that their songs come first. Nothing is sent while you type.
 
