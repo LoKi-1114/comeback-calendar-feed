@@ -1,16 +1,16 @@
-# Feed build 2026-12-26 21:53 UTC
+# Feed build 2026-12-27 22:10 UTC
 
 - releases: 1998
-- scheduled: 69
-- tba: 58
+- scheduled: 68
+- tba: 57
 - artists: 21737
-- archived: 18130
+- archived: 18116
 - show wins: 1462
 
 ## Sources
 
-- kpopcomebacks: 3 pages, 233 entries
-- kpopwiki: 13 pages, 116 entries
+- kpopcomebacks: 3 pages, 236 entries
+- kpopwiki: 13 pages, 117 entries
 - kprofiles: 2 pages, 769 entries
 - wikipedia: 3 pages, 73 entries
 
@@ -21,7 +21,7 @@
 - genre lists (390 entries): 1 artists sorted, 0 added
 - 11 credits settled between sources: 2026winterwithus:christmasrecipe: hui -> hui-pentagon; thepresent: yeojin -> yeojin-loossemble; ddddigitaldetoxdisco: maya -> maya-xg; saturnsavenue: swan -> swan-angels; deepwhite: jin-young -> jinyoung-b1a4; arch//pe365: h-pe-princess-jp -> hiipe-princess; dejavu: nayoung -> lee-nayoung; winterpropose: seowon -> seowon-2; mychristmasthecarol: yeojin -> yeojin-loossemble; verygood: h-pe-princess-jp -> hiipe-princess; 겨울의고백: seowon -> seowon-2
 - 2 releases listed twice with other credits: 2026 Winter With US : Christmas Recipe, Renegade
-- 403 releases listed by MusicBrainz only
+- 402 releases listed by MusicBrainz only
 
 ## Date conflicts (needs review)
 
