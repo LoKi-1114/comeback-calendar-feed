@@ -1,25 +1,21 @@
-# Feed build 2026-12-29 01:58 UTC
+# Feed build 2026-12-29 23:42 UTC
 
-- releases: 2027
-- scheduled: 70
+- releases: 2051
+- scheduled: 91
 - tba: 57
-- artists: 21774
+- artists: 21788
 - archived: 18247
-- concerts: 88
 - show wins: 1462
 
 ## Sources
 
-- kpopcomebacks: 3 pages, 243 entries
-- kpopwiki: 13 pages, 117 entries
-- kprofiles: 2 pages, 820 entries
-- show wins: 6 pages, 229 entries
+- kpopcomebacks: 3 pages, 246 entries
+- kpopwiki: 13 pages, 118 entries
+- kprofiles: 2 pages, 843 entries
 - wikipedia: 3 pages, 74 entries
 
 ## Notes
 
-- kpopwiki new artist check: 9150 listed, 11 new (7 with a debut date), 1 namesakes left
-- musicbrainz: 19309 releases of our artists in the dump
 - kpop.fandom.com: live robots.txt unreadable; using copy verified 2026-11-27
 - wikipedia: 48 entries of artists we don't have
 - genre lists (390 entries): 1 artists sorted, 0 added
@@ -48,40 +44,17 @@
 
 ## New artists (flags guessed unless from kprofiles; curate if wrong)
 
-- Momppae Girls (momppae-girls): KR
-- T.ki (t-ki): KR
-- The Kitchen (the-kitchen): KR
-- Bronz (bronz): KR
-- SM upcoming boy group (sm-upcoming-boy-group): KR
-- XTNS (xtns): KR
-- Lee Junga (lee-junga): KR
-- MEPZ (mepz): KR
-- Play House (play-house): KR
-- VANNER H&S (vanner-h-and-s): KR
-- Wind Hold Venus (wind-hold-venus): KR
-- Opius (opius): KR
-- LEE SANG MI (lee-sang-mi): KR
-- Ryeojin (ryeojin): KR
-- 05 (05): KR
-- Yang Kyle (yang-kyle): KR
-- PYMEL (pymel): KR
-- gael (gael): KR
-- younglong (younglong): KR
-- TRADE L (trade-l): KR
-- hamo (hamo): KR
-- NAVID (navid): KR
-- DALDAM (daldam): KR
-- Austn (austn): KR
-- LISTELLA (listella): KR
-- Son June Hyuk (son-june-hyuk): KR
-- PATEKO (pateko): KR
-- Yung Blesh (yung-blesh): KR
-- lobonabeat! (lobonabeat): KR
-- Gogang (gogang): KR
-- 9duck (9duck): KR
-- ROSESIA (rosesia): KR
-- PEEPPEEP (peeppeep): KR
-- Coker (coker): KR
-- Jong Min Moon (jong-min-moon): KR
-- Everyday Monday (everyday-monday): KR
-- FDR (fdr): KR
+- KEIGO (keigo): KR
+- Vincent Blue (vincent-blue): KR
+- KIM YEO MYUNG (kim-yeo-myung): KR
+- Kim Gyeol (kim-gyeol): KR
+- Minit (minit): KR
+- Park Sae Byul (park-sae-byul): KR
+- SUNGHWI (sunghwi): KR
+- Lee ye seong (lee-ye-seong): KR
+- Hippie Kunda (hippie-kunda): KR
+- Jeong Miae (jeong-miae): KR
+- Lee Yun Jung (lee-yun-jung): KR
+- INDOW (indow): KR
+- WOO:DEN (woo-den): KR
+- SURFTIME (surftime): KR
