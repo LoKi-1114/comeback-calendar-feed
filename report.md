@@ -1,27 +1,27 @@
-# Feed build 2026-12-29 23:42 UTC
+# Feed build 2026-12-30 23:39 UTC
 
-- releases: 2051
-- scheduled: 91
+- releases: 2040
+- scheduled: 68
 - tba: 57
-- artists: 21788
-- archived: 18247
+- artists: 21790
+- archived: 18254
 - show wins: 1462
 
 ## Sources
 
-- kpopcomebacks: 3 pages, 246 entries
-- kpopwiki: 13 pages, 118 entries
-- kprofiles: 2 pages, 843 entries
-- wikipedia: 3 pages, 74 entries
+- kpopcomebacks: 3 pages, 259 entries
+- kpopwiki: 13 pages, 122 entries
+- kprofiles: 2 pages, 844 entries
+- wikipedia: 3 pages, 76 entries
 
 ## Notes
 
 - kpop.fandom.com: live robots.txt unreadable; using copy verified 2026-11-27
-- wikipedia: 48 entries of artists we don't have
+- wikipedia: 50 entries of artists we don't have
 - genre lists (390 entries): 1 artists sorted, 0 added
 - 11 credits settled between sources: 2026winterwithus:christmasrecipe: hui -> hui-pentagon; thepresent: yeojin -> yeojin-loossemble; ddddigitaldetoxdisco: maya -> maya-xg; saturnsavenue: swan -> swan-angels; deepwhite: jin-young -> jinyoung-b1a4; arch//pe365: h-pe-princess-jp -> hiipe-princess; dejavu: nayoung -> lee-nayoung; winterpropose: seowon -> seowon-2; mychristmasthecarol: yeojin -> yeojin-loossemble; verygood: h-pe-princess-jp -> hiipe-princess; 겨울의고백: seowon -> seowon-2
 - 2 releases listed twice with other credits: 2026 Winter With US : Christmas Recipe, Renegade
-- 382 releases listed by MusicBrainz only
+- 366 releases listed by MusicBrainz only
 
 ## Date conflicts (needs review)
 
@@ -44,17 +44,5 @@
 
 ## New artists (flags guessed unless from kprofiles; curate if wrong)
 
-- KEIGO (keigo): KR
-- Vincent Blue (vincent-blue): KR
-- KIM YEO MYUNG (kim-yeo-myung): KR
-- Kim Gyeol (kim-gyeol): KR
-- Minit (minit): KR
-- Park Sae Byul (park-sae-byul): KR
-- SUNGHWI (sunghwi): KR
-- Lee ye seong (lee-ye-seong): KR
-- Hippie Kunda (hippie-kunda): KR
-- Jeong Miae (jeong-miae): KR
-- Lee Yun Jung (lee-yun-jung): KR
-- INDOW (indow): KR
-- WOO:DEN (woo-den): KR
-- SURFTIME (surftime): KR
+- KOOKIES (kookies): KR
+- INVI (invi): PH
