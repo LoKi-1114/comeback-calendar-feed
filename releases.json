@@ -1,850 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T23:39:05Z",
+  "generated_at": "2027-01-01T23:42:43Z",
   "releases": [
-    {
-      "id": "rel_0561adc5794a",
-      "artist_ids": [
-        "sii"
-      ],
-      "title": "TOUCH (feat. WZN)",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_0748f71cef35",
-      "artist_ids": [
-        "corbyn"
-      ],
-      "title": "To Whom It May Concern (Mixtape Vol.1)",
-      "title_track": "Selfish",
-      "title_confirmed": true,
-      "types": [
-        "comeback",
-        "ep"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": "KR",
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.6,
-      "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/11/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        },
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_116239e6b806",
-      "artist_ids": [
-        "viceversa"
-      ],
-      "title": "MZ MDNG (feat. EK) | LMFAO | HIGH 😀 LOW",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_1b8dc5d1c205",
-      "artist_ids": [
-        "maya-xg"
-      ],
-      "title": "권주가",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        },
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/11/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_1ddec54203a9",
-      "artist_ids": [
-        "limitless-pink"
-      ],
-      "title": "We own the day",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback",
-        "single"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Tokyo",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "JP"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "musicbrainz",
-          "url": "https://musicbrainz.org/release-group/67c41b3d-c5cc-4919-a531-c21871002f7f",
-          "seen_at": "2026-12-31T23:39:05Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_2393dc953385",
-      "artist_ids": [
-        "monday-feeling"
-      ],
-      "title": "SEOUL",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_39d4c9aa9627",
-      "artist_ids": [
-        "kg-crown"
-      ],
-      "title": "Shut Up I'm in Paris",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback",
-        "english_release",
-        "digital_single"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "US",
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kpopwiki",
-          "url": "https://kpop.fandom.com/wiki/Shut_Up_I'm_in_Paris",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_43611fb393e9",
-      "artist_ids": [
-        "saeneok"
-      ],
-      "title": "RE-ROAD RE-ROAD",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_43a6212aa665",
-      "artist_ids": [
-        "nanome"
-      ],
-      "title": "Only Sunset",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_44d453a43f3e",
-      "artist_ids": [
-        "hyukjin"
-      ],
-      "title": "特別だから",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback",
-        "japanese_release",
-        "digital_single"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": "00:00:00",
-      "source_tz": "Asia/Tokyo",
-      "market": "JP",
-      "status": "released",
-      "flags": [
-        "KR",
-        "JP"
-      ],
-      "confidence": 0.55,
-      "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/11/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": true,
-      "release_at_utc": "2026-10-31T15:00:00Z"
-    },
-    {
-      "id": "rel_46db7ce6be33",
-      "artist_ids": [
-        "natural"
-      ],
-      "title": "新時代コミュニケーション (2026 ver.)",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback",
-        "ep",
-        "alt_version"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Tokyo",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "JP"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "musicbrainz",
-          "url": "https://musicbrainz.org/release-group/a57218b2-8bd4-4e43-9658-6f8b44bf51c8",
-          "seen_at": "2026-12-31T23:39:05Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_5ea31b2f67c0",
-      "artist_ids": [
-        "wack"
-      ],
-      "title": "Why Does My Heart",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_692ed041e639",
-      "artist_ids": [
-        "rico-love",
-        "babylon",
-        "dwayne"
-      ],
-      "title": "On My Way",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "collab"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_7dfafeba8d71",
-      "artist_ids": [
-        "viceversa",
-        "p-cassady"
-      ],
-      "title": ":D",
-      "title_track": "MZ MDNG (Feat. EK) / ZARANG (Feat. P. Cassady) / LMFAO / HIGH :D LOW",
-      "title_confirmed": true,
-      "types": [
-        "collab",
-        "album"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": "KR",
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/11/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_8a09b900eb62",
-      "artist_ids": [
-        "hyukjin"
-      ],
-      "title": "오늘부터 우린(You and I, Today.)",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback",
-        "digital_single",
-        "japanese_release"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": "00:00:00",
-      "source_tz": "Asia/Seoul",
-      "market": "KR",
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.95,
-      "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/11/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        },
-        {
-          "name": "kpopwiki",
-          "url": "https://kpop.fandom.com/wiki/You_and_I,_Today._(Japanese_single)",
-          "seen_at": "2026-11-29T23:30:56Z"
-        },
-        {
-          "name": "kpopwiki",
-          "url": "https://kpop.fandom.com/wiki/You_and_I,_Today._(Korean_single)",
-          "seen_at": "2026-11-29T23:30:56Z"
-        },
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": true,
-      "release_at_utc": "2026-10-31T15:00:00Z"
-    },
-    {
-      "id": "rel_9f0f4611be94",
-      "artist_ids": [
-        "juho",
-        "nilo"
-      ],
-      "title": "이별 편지",
-      "title_track": "The Last Letter",
-      "title_confirmed": true,
-      "types": [
-        "collab",
-        "digital_single"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": "KR",
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.6,
-      "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/11/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        },
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_a1f5ba0035be",
-      "artist_ids": [
-        "zenith"
-      ],
-      "title": "See You",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback",
-        "japanese_release",
-        "digital_single"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": "00:00:00",
-      "source_tz": "Asia/Tokyo",
-      "market": "JP",
-      "status": "released",
-      "flags": [
-        "KR",
-        "JP"
-      ],
-      "confidence": 0.95,
-      "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/11/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        },
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        },
-        {
-          "name": "kpopwiki",
-          "url": "https://kpop.fandom.com/wiki/See_You",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": true,
-      "release_at_utc": "2026-10-31T15:00:00Z"
-    },
-    {
-      "id": "rel_adad002debc4",
-      "artist_ids": [
-        "park-ji-hyeon"
-      ],
-      "title": "바보에게 바보가",
-      "title_track": "Dear. My Fool",
-      "title_confirmed": true,
-      "types": [
-        "comeback",
-        "single"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": "KR",
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.6,
-      "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/11/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        },
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_adb9f3fe4276",
-      "artist_ids": [
-        "lee-jin-hyuk"
-      ],
-      "title": "D - CANDELA",
-      "title_track": "FUEGO",
-      "title_confirmed": true,
-      "types": [
-        "comeback",
-        "digital_single"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": "KR",
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.6,
-      "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/11/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        },
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_c81fde1f9161",
-      "artist_ids": [
-        "dj-sparrow"
-      ],
-      "title": "The Toy Parade’s Wedding Waltz",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_cae717f33177",
-      "artist_ids": [
-        "everyday-hyo"
-      ],
-      "title": "A Thorn in My Throat | Last Letter",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_dc34b744093f",
-      "artist_ids": [
-        "showvin"
-      ],
-      "title": "Dear My Son (2026 ver.)",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback",
-        "alt_version"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_e588acbc07ea",
-      "artist_ids": [
-        "winwin"
-      ],
-      "title": "Back At One",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "debut"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "CN",
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_f119dfc7b3a7",
-      "artist_ids": [
-        "qxn"
-      ],
-      "title": "DYINGMESSAGE",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "comeback"
-      ],
-      "date_local": "2026-11-01",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/november-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-11-29T23:30:56Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-11-29T23:30:56Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
     {
       "id": "rel_05b6fcde2569",
       "artist_ids": [
@@ -34662,11 +33819,11 @@
         {
           "name": "by hand",
           "url": "https://www.asiavibes.info/2026/12/bloom-project-zhan-theme-song/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -60259,38 +59416,6 @@
       "release_at_utc": null
     },
     {
-      "id": "rel_596b1dd1b5af",
-      "artist_ids": [
-        "bae-jin-young"
-      ],
-      "title": "Deja Vu (with Lee Nayoung)",
-      "title_track": null,
-      "title_confirmed": true,
-      "types": [
-        "pre_release"
-      ],
-      "date_local": "2026-12-23",
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "released",
-      "flags": [
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/december-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
       "id": "rel_6283f042fd83",
       "artist_ids": [
         "lovelybut"
@@ -64447,44 +63572,28 @@
       "title_track": null,
       "title_confirmed": true,
       "types": [
-        "pre_release",
-        "digital_single"
+        "pre_release"
       ],
       "date_local": "2026-12-28",
-      "time_local": "18:00:00",
+      "time_local": null,
       "source_tz": "Asia/Seoul",
-      "market": "KR",
+      "market": null,
       "status": "released",
       "flags": [
         "KR"
       ],
-      "confidence": 0.95,
+      "confidence": 0.4,
       "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
-        {
-          "name": "kpopwiki",
-          "url": "https://kpop.fandom.com/wiki/Lost_in_Seoul_City",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/december-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
-      "time_confirmed": true,
-      "release_at_utc": "2026-12-28T09:00:00Z"
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
     },
     {
       "id": "rel_49b339456b54",
@@ -65001,43 +64110,28 @@
       "title_track": null,
       "title_confirmed": true,
       "types": [
-        "special_single"
+        "comeback"
       ],
       "date_local": "2026-12-28",
-      "time_local": "18:00:00",
+      "time_local": null,
       "source_tz": "Asia/Seoul",
-      "market": "KR",
+      "market": null,
       "status": "released",
       "flags": [
         "KR"
       ],
-      "confidence": 0.95,
+      "confidence": 0.4,
       "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
-        {
-          "name": "kpopwiki",
-          "url": "https://kpop.fandom.com/wiki/Gravity_(THE_BOYZ)",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/december-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
-      "time_confirmed": true,
-      "release_at_utc": "2026-12-28T09:00:00Z"
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
     },
     {
       "id": "rel_eb6cf80ba050",
@@ -65506,43 +64600,32 @@
       "artist_ids": [
         "st-van"
       ],
-      "title": "Ain't It Funny",
+      "title": "Ain’t It Funny",
       "title_track": null,
       "title_confirmed": true,
       "types": [
-        "debut",
-        "single"
+        "debut"
       ],
       "date_local": "2026-12-29",
-      "time_local": "12:00:00",
+      "time_local": null,
       "source_tz": "Asia/Seoul",
-      "market": "KR",
+      "market": null,
       "status": "released",
       "flags": [
         "KR"
       ],
-      "confidence": 0.75,
+      "confidence": 0.4,
       "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/december-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
-      "time_confirmed": true,
-      "release_at_utc": "2026-12-29T03:00:00Z"
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
     },
     {
       "id": "rel_4565b2347375",
@@ -65581,50 +64664,32 @@
       "artist_ids": [
         "wooah"
       ],
-      "title": "Wish With W : Vol.5",
-      "title_track": "STRANGE",
+      "title": "STRANGE",
+      "title_track": null,
       "title_confirmed": true,
       "types": [
-        "comeback",
-        "single",
-        "album",
-        "digital_single"
+        "comeback"
       ],
       "date_local": "2026-12-29",
-      "time_local": "18:00:00",
+      "time_local": null,
       "source_tz": "Asia/Seoul",
-      "market": "KR",
+      "market": null,
       "status": "released",
       "flags": [
         "KR"
       ],
-      "confidence": 0.95,
+      "confidence": 0.4,
       "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
-        {
-          "name": "kpopwiki",
-          "url": "https://kpop.fandom.com/wiki/Wish_With_W_:_Vol.5",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/december-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
-      "time_confirmed": true,
-      "release_at_utc": "2026-12-29T09:00:00Z"
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
     },
     {
       "id": "rel_6ffc666199de",
@@ -66532,48 +65597,32 @@
       "artist_ids": [
         "modyssey"
       ],
-      "title": "겨울이라는 이름으로",
-      "title_track": "Winter After Winter",
+      "title": "Winter After Winter",
+      "title_track": null,
       "title_confirmed": true,
       "types": [
-        "special_single",
-        "digital_single"
+        "comeback"
       ],
       "date_local": "2026-12-30",
-      "time_local": "18:00:00",
+      "time_local": null,
       "source_tz": "Asia/Seoul",
-      "market": "KR",
+      "market": null,
       "status": "released",
       "flags": [
         "KR"
       ],
-      "confidence": 0.95,
+      "confidence": 0.4,
       "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
-        {
-          "name": "kpopwiki",
-          "url": "https://kpop.fandom.com/wiki/Winter_After_Winter",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/december-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
-      "time_confirmed": true,
-      "release_at_utc": "2026-12-30T09:00:00Z"
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
     },
     {
       "id": "rel_5b4803084bc8",
@@ -67002,53 +66051,32 @@
       "artist_ids": [
         "kickflip"
       ],
-      "title": "미완성 (Holiday Remix) / 미완성 (Newsboy Groove Remix)",
-      "title_track": "Puzzle Piece (Holiday Remix)",
+      "title": "Puzzle Piece (Holiday Remix)",
+      "title_track": null,
       "title_confirmed": true,
       "types": [
-        "remix",
-        "single"
+        "remix"
       ],
       "date_local": "2026-12-30",
-      "time_local": "18:00:00",
+      "time_local": null,
       "source_tz": "Asia/Seoul",
-      "market": "KR",
+      "market": null,
       "status": "released",
       "flags": [
         "KR"
       ],
-      "confidence": 0.95,
+      "confidence": 0.4,
       "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
-        {
-          "name": "kpopwiki",
-          "url": "https://kpop.fandom.com/wiki/Puzzle_Piece_(Holiday_Remix)",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
-        {
-          "name": "kpopwiki",
-          "url": "https://kpop.fandom.com/wiki/Puzzle_Piece_(Newsboy_Groove_Remix)",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/december-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
-      "time_confirmed": true,
-      "release_at_utc": "2026-12-30T09:00:00Z"
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
     },
     {
       "id": "rel_b78876e4524c",
@@ -67255,43 +66283,32 @@
       "artist_ids": [
         "shin-seo-yun"
       ],
-      "title": "NOSTALGIA",
-      "title_track": "삐에로는 우릴 보고 웃지 / 이별비",
-      "title_confirmed": true,
+      "title": null,
+      "title_track": null,
+      "title_confirmed": false,
       "types": [
-        "debut",
-        "ep"
+        "debut"
       ],
       "date_local": "2026-12-30",
-      "time_local": "12:00:00",
+      "time_local": null,
       "source_tz": "Asia/Seoul",
-      "market": "KR",
+      "market": null,
       "status": "released",
       "flags": [
         "KR"
       ],
-      "confidence": 0.75,
+      "confidence": 0.4,
       "sources": [
-        {
-          "name": "kpopcomebacks",
-          "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/december-2026-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
-      "time_confirmed": true,
-      "release_at_utc": "2026-12-30T03:00:00Z"
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
     },
     {
       "id": "rel_fe8b3fae17d2",
@@ -67341,7 +66358,7 @@
       "time_local": "18:00:00",
       "source_tz": "Asia/Seoul",
       "market": "KR",
-      "status": "scheduled",
+      "status": "released",
       "flags": [
         "KR"
       ],
@@ -67383,11 +66400,11 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2026-12-31T15:00:00Z"
     },
@@ -67416,11 +66433,11 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-01T09:00:00Z"
     },
@@ -67449,11 +66466,11 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-01T03:00:00Z"
     },
@@ -67482,11 +66499,11 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-02T03:00:00Z"
     },
@@ -67515,21 +66532,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Silent_Blue",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-02T09:00:00Z"
     },
@@ -67542,7 +66559,7 @@
       "title_track": "DreaMY",
       "title_confirmed": true,
       "types": [
-        "debut",
+        "comeback",
         "ep"
       ],
       "date_local": "2027-01-02",
@@ -67553,21 +66570,16 @@
       "flags": [
         "KR"
       ],
-      "confidence": 0.75,
+      "confidence": 0.55,
       "sources": [
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        },
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-02T09:00:00Z"
     },
@@ -67596,11 +66608,11 @@
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Thank_You_(Lim_Jisoo)",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -67630,21 +66642,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Dear_Tomorrow_(WONDER_ATTACK)",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-04T09:00:00Z"
     },
@@ -67673,21 +66685,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Unknown_Person",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-04T09:00:00Z"
     },
@@ -67716,21 +66728,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/The_15/15_Part_1",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-04T09:00:00Z"
     },
@@ -67759,21 +66771,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Second_Wind:_The_Wind_Sound",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-05T09:00:00Z"
     },
@@ -67801,11 +66813,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -67834,21 +66846,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Toast",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-06T09:00:00Z"
     },
@@ -67876,11 +66888,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -67908,11 +66920,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -67941,21 +66953,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Nocturne_(ONF)",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-11T09:00:00Z"
     },
@@ -67984,21 +66996,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Out_of_the_Blue_(oftheblue)",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-11T09:00:00Z"
     },
@@ -68007,9 +67019,9 @@
       "artist_ids": [
         "xtns"
       ],
-      "title": null,
+      "title": "Bungee",
       "title_track": null,
-      "title_confirmed": false,
+      "title_confirmed": true,
       "types": [
         "debut"
       ],
@@ -68021,16 +67033,21 @@
       "flags": [
         "KR"
       ],
-      "confidence": 0.4,
+      "confidence": 0.6,
       "sources": [
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
+        },
+        {
+          "name": "kpopwiki",
+          "url": "https://kpop.fandom.com/wiki/Bungee_(XTNS)",
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -68059,12 +67076,12 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/One_Voice,_Unified_Sound",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [
@@ -68076,7 +67093,7 @@
           }
         }
       ],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -68106,21 +67123,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Sun_&_Gloves",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-12T09:00:00Z"
     },
@@ -68150,21 +67167,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Phone_Me",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-12T05:00:00Z"
     },
@@ -68193,16 +67210,16 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Question_Note",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-12T09:00:00Z"
     },
@@ -68264,16 +67281,16 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-13T03:00:00Z"
     },
@@ -68303,21 +67320,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Telepathy_(AEN)",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-13T09:00:00Z"
     },
@@ -68346,16 +67363,16 @@
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Caviar",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -68384,13 +67401,79 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-14T09:00:00Z"
+    },
+    {
+      "id": "rel_2197e2759ab3",
+      "artist_ids": [
+        "da-ice"
+      ],
+      "title": "Da-ice Best 2",
+      "title_track": null,
+      "title_confirmed": true,
+      "types": [
+        "comeback",
+        "album"
+      ],
+      "date_local": "2027-01-15",
+      "time_local": null,
+      "source_tz": "Asia/Tokyo",
+      "market": null,
+      "status": "scheduled",
+      "flags": [
+        "JP"
+      ],
+      "confidence": 0.4,
+      "sources": [
+        {
+          "name": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2027_in_Japanese_music",
+          "seen_at": "2027-01-01T23:42:43Z"
+        }
+      ],
+      "conflicts": [],
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
+    },
+    {
+      "id": "rel_4b39b23d29cd",
+      "artist_ids": [
+        "dindin"
+      ],
+      "title": null,
+      "title_track": null,
+      "title_confirmed": false,
+      "types": [
+        "comeback",
+        "ep"
+      ],
+      "date_local": "2027-01-15",
+      "time_local": null,
+      "source_tz": "Asia/Seoul",
+      "market": "KR",
+      "status": "scheduled",
+      "flags": [
+        "KR"
+      ],
+      "confidence": 0.4,
+      "sources": [
+        {
+          "name": "kpopcomebacks",
+          "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
+          "seen_at": "2027-01-01T23:42:43Z"
+        }
+      ],
+      "conflicts": [],
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
     },
     {
       "id": "rel_aa284fe11a29",
@@ -68418,21 +67501,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Dive_Into_You",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-15T09:00:00Z"
     },
@@ -68494,21 +67577,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Pink_Aurora",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-18T09:00:00Z"
     },
@@ -68537,21 +67620,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Being",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -68580,21 +67663,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Dear._Eve",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-18T09:00:00Z"
     },
@@ -68623,21 +67706,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Fine_Control",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-18T09:00:00Z"
     },
@@ -68667,11 +67750,11 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -68700,21 +67783,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Know",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-19T05:00:00Z"
     },
@@ -68752,6 +67835,38 @@
       "release_at_utc": null
     },
     {
+      "id": "rel_2fdc0bd9287a",
+      "artist_ids": [
+        "ve-nyx"
+      ],
+      "title": "DreaMY",
+      "title_track": null,
+      "title_confirmed": true,
+      "types": [
+        "debut"
+      ],
+      "date_local": "2027-01-20",
+      "time_local": null,
+      "source_tz": "Asia/Seoul",
+      "market": null,
+      "status": "scheduled",
+      "flags": [
+        "KR"
+      ],
+      "confidence": 0.4,
+      "sources": [
+        {
+          "name": "kprofiles",
+          "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
+          "seen_at": "2027-01-01T23:42:43Z"
+        }
+      ],
+      "conflicts": [],
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
+    },
+    {
       "id": "rel_3e0ef321b84b",
       "artist_ids": [
         "xikers"
@@ -68778,21 +67893,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Joy!_(xikers)",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -68823,11 +67938,11 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -68859,21 +67974,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Daybreak/Replay_-Japanese_Ver.-",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -68902,16 +68017,16 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -68939,11 +68054,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -68972,23 +68087,89 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/The_Energy_Part.1",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-21T09:00:00Z"
+    },
+    {
+      "id": "rel_aa8e66c74f48",
+      "artist_ids": [
+        "hangang-sisters"
+      ],
+      "title": "The Re:ver",
+      "title_track": null,
+      "title_confirmed": true,
+      "types": [
+        "comeback",
+        "ep"
+      ],
+      "date_local": "2027-01-21",
+      "time_local": "18:00:00",
+      "source_tz": "Asia/Seoul",
+      "market": "KR",
+      "status": "scheduled",
+      "flags": [
+        "KR"
+      ],
+      "confidence": 0.55,
+      "sources": [
+        {
+          "name": "kpopcomebacks",
+          "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
+          "seen_at": "2027-01-01T23:42:43Z"
+        }
+      ],
+      "conflicts": [],
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": true,
+      "release_at_utc": "2027-01-21T09:00:00Z"
+    },
+    {
+      "id": "rel_e69a49391b22",
+      "artist_ids": [
+        "choi-soo-ho"
+      ],
+      "title": "SOLACE",
+      "title_track": null,
+      "title_confirmed": true,
+      "types": [
+        "comeback",
+        "album"
+      ],
+      "date_local": "2027-01-21",
+      "time_local": "12:00:00",
+      "source_tz": "Asia/Seoul",
+      "market": "KR",
+      "status": "scheduled",
+      "flags": [
+        "KR"
+      ],
+      "confidence": 0.55,
+      "sources": [
+        {
+          "name": "kpopcomebacks",
+          "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
+          "seen_at": "2027-01-01T23:42:43Z"
+        }
+      ],
+      "conflicts": [],
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": true,
+      "release_at_utc": "2027-01-21T03:00:00Z"
     },
     {
       "id": "rel_9d5484b03843",
@@ -69017,16 +68198,16 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69054,11 +68235,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69089,21 +68270,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/'Love&Pop'_Pt.3",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69134,21 +68315,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Seishun_Doumei",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69245,11 +68426,11 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69312,16 +68493,16 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/01/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-01-28T15:00:00Z"
     },
@@ -69352,21 +68533,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/02/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Toxic_Heart",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69394,11 +68575,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69429,21 +68610,21 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/02/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Aim_For_More",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69473,11 +68654,11 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/02/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": true,
       "release_at_utc": "2027-02-12T15:00:00Z"
     },
@@ -69508,16 +68689,16 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/02/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         },
         {
           "name": "kpopwiki",
           "url": "https://kpop.fandom.com/wiki/Tenacity_-Japan_Special_Edition-",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69578,11 +68759,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69611,11 +68792,11 @@
         {
           "name": "kpopcomebacks",
           "url": "https://www.kpopcomebacks.com/calendar/2027/02/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69643,11 +68824,92 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
+    },
+    {
+      "id": "rel_1661e2232da5",
+      "artist_ids": [
+        "nexz"
+      ],
+      "title": "Do Do Do",
+      "title_track": null,
+      "title_confirmed": true,
+      "types": [
+        "comeback",
+        "japanese_release",
+        "album"
+      ],
+      "date_local": "2027-03-10",
+      "time_local": null,
+      "source_tz": "Asia/Tokyo",
+      "market": "JP",
+      "status": "scheduled",
+      "flags": [
+        "KR",
+        "JP"
+      ],
+      "confidence": 0.6,
+      "sources": [
+        {
+          "name": "kpopcomebacks",
+          "url": "https://www.kpopcomebacks.com/calendar/2027/03/",
+          "seen_at": "2027-01-01T23:42:43Z"
+        },
+        {
+          "name": "kpopwiki",
+          "url": "https://kpop.fandom.com/wiki/Do_Do_Do",
+          "seen_at": "2027-01-01T23:42:43Z"
+        }
+      ],
+      "conflicts": [],
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
+    },
+    {
+      "id": "rel_a7441b46b797",
+      "artist_ids": [
+        "hi-fi-un-corn"
+      ],
+      "title": "MIMINARI",
+      "title_track": null,
+      "title_confirmed": true,
+      "types": [
+        "comeback",
+        "japanese_release",
+        "single",
+        "album"
+      ],
+      "date_local": "2027-03-10",
+      "time_local": null,
+      "source_tz": "Asia/Tokyo",
+      "market": "JP",
+      "status": "scheduled",
+      "flags": [
+        "JP",
+        "KR"
+      ],
+      "confidence": 0.6,
+      "sources": [
+        {
+          "name": "kpopcomebacks",
+          "url": "https://www.kpopcomebacks.com/calendar/2027/03/",
+          "seen_at": "2027-01-01T23:42:43Z"
+        },
+        {
+          "name": "kpopwiki",
+          "url": "https://kpop.fandom.com/wiki/Miminari",
+          "seen_at": "2027-01-01T23:42:43Z"
+        }
+      ],
+      "conflicts": [],
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69685,6 +68947,193 @@
       "release_at_utc": null
     },
     {
+      "id": "rel_4a8757049703",
+      "artist_ids": [
+        "niziu"
+      ],
+      "title": "You're the best",
+      "title_track": null,
+      "title_confirmed": true,
+      "types": [
+        "comeback",
+        "japanese_release",
+        "ep"
+      ],
+      "date_local": "2027-03-17",
+      "time_local": null,
+      "source_tz": "Asia/Tokyo",
+      "market": "JP",
+      "status": "scheduled",
+      "flags": [
+        "JP",
+        "KR"
+      ],
+      "confidence": 0.6,
+      "sources": [
+        {
+          "name": "kpopcomebacks",
+          "url": "https://www.kpopcomebacks.com/calendar/2027/03/",
+          "seen_at": "2027-01-01T23:42:43Z"
+        },
+        {
+          "name": "kpopwiki",
+          "url": "https://kpop.fandom.com/wiki/You're_the_Best",
+          "seen_at": "2027-01-01T23:42:43Z"
+        }
+      ],
+      "conflicts": [],
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
+    },
+    {
+      "id": "rel_510a436c67f1",
+      "artist_ids": [
+        "lightsum"
+      ],
+      "title": "NEW DAYS",
+      "title_track": null,
+      "title_confirmed": true,
+      "types": [
+        "comeback",
+        "japanese_release",
+        "ep"
+      ],
+      "date_local": "2027-03-17",
+      "time_local": null,
+      "source_tz": "Asia/Tokyo",
+      "market": "JP",
+      "status": "scheduled",
+      "flags": [
+        "KR",
+        "JP"
+      ],
+      "confidence": 0.6,
+      "sources": [
+        {
+          "name": "kpopcomebacks",
+          "url": "https://www.kpopcomebacks.com/calendar/2027/03/",
+          "seen_at": "2027-01-01T23:42:43Z"
+        },
+        {
+          "name": "kpopwiki",
+          "url": "https://kpop.fandom.com/wiki/New_Days",
+          "seen_at": "2027-01-01T23:42:43Z"
+        }
+      ],
+      "conflicts": [],
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
+    },
+    {
+      "id": "rel_dde488e94ad0",
+      "artist_ids": [
+        "owv"
+      ],
+      "title": "TETRA",
+      "title_track": null,
+      "title_confirmed": true,
+      "types": [
+        "comeback",
+        "japanese_release",
+        "album"
+      ],
+      "date_local": "2027-03-17",
+      "time_local": null,
+      "source_tz": "Asia/Tokyo",
+      "market": "JP",
+      "status": "scheduled",
+      "flags": [
+        "JP"
+      ],
+      "confidence": 0.4,
+      "sources": [
+        {
+          "name": "kpopcomebacks",
+          "url": "https://www.kpopcomebacks.com/calendar/2027/03/",
+          "seen_at": "2027-01-01T23:42:43Z"
+        }
+      ],
+      "conflicts": [],
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
+    },
+    {
+      "id": "rel_eafc9a1ac8f7",
+      "artist_ids": [
+        "yuta"
+      ],
+      "title": "DEFY",
+      "title_track": null,
+      "title_confirmed": true,
+      "types": [
+        "comeback",
+        "japanese_release",
+        "ep"
+      ],
+      "date_local": "2027-03-17",
+      "time_local": null,
+      "source_tz": "Asia/Tokyo",
+      "market": "JP",
+      "status": "scheduled",
+      "flags": [
+        "JP",
+        "KR"
+      ],
+      "confidence": 0.6,
+      "sources": [
+        {
+          "name": "kpopcomebacks",
+          "url": "https://www.kpopcomebacks.com/calendar/2027/03/",
+          "seen_at": "2027-01-01T23:42:43Z"
+        },
+        {
+          "name": "kpopwiki",
+          "url": "https://kpop.fandom.com/wiki/Defy",
+          "seen_at": "2027-01-01T23:42:43Z"
+        }
+      ],
+      "conflicts": [],
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
+    },
+    {
+      "id": "rel_002e0772ba00",
+      "artist_ids": [
+        "yuta"
+      ],
+      "title": null,
+      "title_track": null,
+      "title_confirmed": false,
+      "types": [
+        "comeback"
+      ],
+      "date_local": null,
+      "time_local": null,
+      "source_tz": "Asia/Seoul",
+      "market": null,
+      "status": "tba",
+      "flags": [
+        "JP",
+        "KR"
+      ],
+      "confidence": 0.4,
+      "sources": [
+        {
+          "name": "kprofiles",
+          "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
+          "seen_at": "2027-01-01T23:42:43Z"
+        }
+      ],
+      "conflicts": [],
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
+    },
+    {
       "id": "rel_0303667b355f",
       "artist_ids": [
         "onew"
@@ -69708,11 +69157,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69740,11 +69189,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69772,11 +69221,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69839,11 +69288,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69871,11 +69320,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69903,45 +69352,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_1661e2232da5",
-      "artist_ids": [
-        "nexz"
-      ],
-      "title": null,
-      "title_track": null,
-      "title_confirmed": false,
-      "types": [
-        "comeback",
-        "japanese_release"
-      ],
-      "date_local": null,
-      "time_local": null,
-      "source_tz": "Asia/Tokyo",
-      "market": "JP",
-      "status": "tba",
-      "flags": [
-        "KR",
-        "JP"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -69969,11 +69384,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70001,11 +69416,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70033,11 +69448,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70065,11 +69480,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70129,11 +69544,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70161,11 +69576,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70193,11 +69608,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70225,11 +69640,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70257,11 +69672,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70289,11 +69704,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70321,43 +69736,45 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
     {
-      "id": "rel_510a436c67f1",
+      "id": "rel_5135743b6262",
       "artist_ids": [
-        "lightsum"
+        "nexz"
       ],
       "title": null,
       "title_track": null,
       "title_confirmed": false,
       "types": [
-        "comeback"
+        "comeback",
+        "japanese_release"
       ],
       "date_local": null,
       "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
+      "source_tz": "Asia/Tokyo",
+      "market": "JP",
       "status": "tba",
       "flags": [
-        "KR"
+        "KR",
+        "JP"
       ],
       "confidence": 0.4,
       "sources": [
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70385,11 +69802,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70417,11 +69834,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70483,11 +69900,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70515,11 +69932,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70547,11 +69964,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70579,11 +69996,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70611,11 +70028,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70643,11 +70060,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70675,11 +70092,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70707,11 +70124,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70771,11 +70188,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70803,11 +70220,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70835,11 +70252,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70867,11 +70284,43 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
+    },
+    {
+      "id": "rel_a0f79e3bbbc9",
+      "artist_ids": [
+        "owv"
+      ],
+      "title": null,
+      "title_track": null,
+      "title_confirmed": false,
+      "types": [
+        "comeback"
+      ],
+      "date_local": null,
+      "time_local": null,
+      "source_tz": "Asia/Seoul",
+      "market": null,
+      "status": "tba",
+      "flags": [
+        "JP"
+      ],
+      "confidence": 0.4,
+      "sources": [
+        {
+          "name": "kprofiles",
+          "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
+          "seen_at": "2027-01-01T23:42:43Z"
+        }
+      ],
+      "conflicts": [],
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70900,11 +70349,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70932,11 +70381,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70964,11 +70413,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -70996,11 +70445,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -71030,11 +70479,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -71062,11 +70511,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -71094,11 +70543,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -71127,11 +70576,43 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
+      "time_confirmed": false,
+      "release_at_utc": null
+    },
+    {
+      "id": "rel_cb540de4dd29",
+      "artist_ids": [
+        "lightsum"
+      ],
+      "title": null,
+      "title_track": null,
+      "title_confirmed": false,
+      "types": [
+        "comeback"
+      ],
+      "date_local": null,
+      "time_local": null,
+      "source_tz": "Asia/Seoul",
+      "market": null,
+      "status": "tba",
+      "flags": [
+        "KR"
+      ],
+      "confidence": 0.4,
+      "sources": [
+        {
+          "name": "kprofiles",
+          "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
+          "seen_at": "2027-01-01T23:42:43Z"
+        }
+      ],
+      "conflicts": [],
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -71159,11 +70640,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -71191,43 +70672,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_dde488e94ad0",
-      "artist_ids": [
-        "owv"
-      ],
-      "title": null,
-      "title_track": null,
-      "title_confirmed": false,
-      "types": [
-        "comeback"
-      ],
-      "date_local": null,
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "tba",
-      "flags": [
-        "JP"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -71255,11 +70704,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -71353,11 +70802,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -71385,44 +70834,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
-      "time_confirmed": false,
-      "release_at_utc": null
-    },
-    {
-      "id": "rel_eafc9a1ac8f7",
-      "artist_ids": [
-        "yuta"
-      ],
-      "title": null,
-      "title_track": null,
-      "title_confirmed": false,
-      "types": [
-        "comeback"
-      ],
-      "date_local": null,
-      "time_local": null,
-      "source_tz": "Asia/Seoul",
-      "market": null,
-      "status": "tba",
-      "flags": [
-        "JP",
-        "KR"
-      ],
-      "confidence": 0.4,
-      "sources": [
-        {
-          "name": "kprofiles",
-          "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
-        }
-      ],
-      "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -71450,11 +70866,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     },
@@ -71482,11 +70898,11 @@
         {
           "name": "kprofiles",
           "url": "https://kprofiles.com/january-2027-kpop-comebacks-debuts-releases/",
-          "seen_at": "2026-12-31T23:39:05Z"
+          "seen_at": "2027-01-01T23:42:43Z"
         }
       ],
       "conflicts": [],
-      "updated_at": "2026-12-31T23:39:05Z",
+      "updated_at": "2027-01-01T23:42:43Z",
       "time_confirmed": false,
       "release_at_utc": null
     }
